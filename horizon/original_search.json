@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "paper": [
+    "https://arxiv.org/html/2604.02288v1",
+    "https://arxiv.org/abs/2604.02288"
+  ],
+  "queries": [
+    "\"Unifying Group-Relative\" \"SRPO\" github Sample Routing Gengsheng Li code",
+    "SDPO repo self distillation policy optimization topk add_tail github EMA verl sdpo github",
+    "\"Sample-Routed Policy Optimization\" VLA robotics \"SRPO\" manipulation vision language action 2026",
+    "VLA robot \"self-distillation\" \"failed\" privileged successful sibling rollouts SDPO vision language action 2026 on-policy LIBERO",
+    "robotics VLA GRPO privileged subgoals failure trajectory token level self distillation reinforcement learning online robot 2026"
+  ],
+  "code": [
+    "https://github.com/lasgroup/SDPO/blob/main/verl/trainer/ppo/core_algos.py",
+    "https://github.com/lasgroup/SDPO/blob/main/verl/workers/actor/dp_actor.py",
+    "https://github.com/lasgroup/SDPO/blob/main/verl/workers/config/actor.py",
+    "https://github.com/lasgroup/SDPO/blob/main/verl/trainer/ppo/ray_trainer.py"
+  ],
+  "neighbors": [
+    "https://arxiv.org/html/2612.02720",
+    "https://arxiv.org/html/2608.13395",
+    "https://arxiv.org/html/2611.30534",
+    "https://arxiv.org/html/2606.25800",
+    "https://arxiv.org/html/2603.26666",
+    "https://arxiv.org/html/2610.32431"
+  ],
+  "scope": "paper v1 and selected passages of related full texts; no exhaustive novelty claim"
+}

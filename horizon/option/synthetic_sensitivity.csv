@@ -1,0 +1,9 @@
+coupling,branch_gap,oracle_gain,trials,passed,rate
+independent,0,0.0,4000,48,0.012
+independent,0.2,0.1,4000,114,0.0285
+independent,0.4,0.2,4000,813,0.20325
+independent,0.6,0.3,4000,2997,0.74925
+shared,0,0.0,4000,0,0.0
+shared,0.2,0.1,4000,8,0.002
+shared,0.4,0.2,4000,661,0.16525
+shared,0.6,0.3,4000,3047,0.76175

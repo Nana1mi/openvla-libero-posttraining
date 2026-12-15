@@ -1,0 +1,5 @@
+task,seed,n,ok,initial_nonempty,mixed,both_orders_ok,first,second,both,neither,first_ok,second_ok,both_ok
+2,97300,4,1,0,1,0,2,0,0,2,1,0,0
+2,97301,4,1,0,1,0,3,1,0,0,1,0,0
+2,97302,4,2,0,1,0,2,1,0,1,2,0,0
+2,97303,4,2,0,1,0,3,1,0,0,2,0,0

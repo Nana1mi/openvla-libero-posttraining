@@ -1,0 +1,9 @@
+task,sub,teacher,student
+0,0,put the black bowl in the bottom drawer of the cabinet and close it; next put the black bowl in the bottom drawer of the cabinet,put the black bowl in the bottom drawer of the cabinet and close it
+0,1,put the black bowl in the bottom drawer of the cabinet and close it; next close the bottom drawer of the cabinet,put the black bowl in the bottom drawer of the cabinet and close it
+1,0,put the yellow and white mug in the microwave and close it; next put the yellow and white mug in the microwave,put the yellow and white mug in the microwave and close it
+1,1,put the yellow and white mug in the microwave and close it; next close the microwave,put the yellow and white mug in the microwave and close it
+2,0,put the white mug on the left plate and put the yellow and white mug on the right plate; next put the white mug on the left plate,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,1,put the white mug on the left plate and put the yellow and white mug on the right plate; next put the yellow and white mug on the right plate,put the white mug on the left plate and put the yellow and white mug on the right plate
+3,0,put the white mug on the plate and put the chocolate pudding to the right of the plate; next put the white mug on the plate,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,1,put the white mug on the plate and put the chocolate pudding to the right of the plate; next put the chocolate pudding to the right of the plate,put the white mug on the plate and put the chocolate pudding to the right of the plate

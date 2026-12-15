@@ -1,0 +1,9 @@
+group,arm,ok,n,rate,first,steps
+task0,base,2,4,0.5,2,1603
+task0,sft,1,4,0.25,3,1908
+task0,fwd,4,4,1.0,4,1113
+task0,matched,2,4,0.5,4,1802
+task0,kl,3,4,0.75,3,1410
+task0,whole,3,4,0.75,4,1510
+task0,prefix,3,4,0.75,3,1492
+task0,shuffled,1,4,0.25,3,1887

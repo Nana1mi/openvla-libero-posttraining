@@ -1,0 +1,7 @@
+task,group,episodes,layouts,first_0,ok_0,first_1,ok_1,first_none,ok_none,first_both,ok_both,ever_remaining0,layouts_remaining0
+0,base,22,22,21,15,0,0,1,0,0,0,0,0
+0,adapted,188,22,163,124,3,0,22,0,0,0,3,2
+1,base,22,22,20,19,0,0,2,0,0,0,0,0
+1,adapted,188,22,165,137,5,0,18,0,0,0,5,2
+2,base,22,22,20,19,0,0,2,0,0,0,0,0
+2,adapted,188,22,176,154,4,0,8,0,0,0,4,2

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+*.pt
+*.npz
+*.tar
+*.tgz
+*.zip
+.env*
+*.pem
+*.key
+.venv/
+**/raw/
+native/model/
+native/deps/

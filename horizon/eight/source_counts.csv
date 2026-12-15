@@ -1,0 +1,12 @@
+arm,n,ok
+base,8,7
+orig_sft,8,5
+orig_rev,8,6
+orig_teacher,8,6
+orig_fwd,8,7
+orig_scaled,8,5
+draw_sft,8,7
+draw_rev,8,5
+draw_teacher,8,7
+draw_fwd,8,5
+draw_scaled,8,5

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "scope": "Targeted overlap checks. Not exhaustive. Selected HTML sections and abstract checks.",
+  "sets": [
+    {
+      "name": "S",
+      "queries": [
+        "robot learning \"replay\" demonstrations \"distractors\" counterfactual augmentation simulator replay same actions manipulation object rearrangement VLA policies",
+        "VLA counterfactual data augmentation simulate replay same action trajectories distractor removal demonstration policy MimicGen Augmented reality 2026",
+        "robot reinforcement learning VLA privileged self practice counterfactual reset state curriculum demonstrations manipulation replay original environment 2026",
+        "site:arxiv.org WorldAug randomization demonstrations replay robot actions distractor",
+        "site:arxiv.org robot imitation manipulation counterfactual augmentation distractor objects replay demonstrations invariance augmentation distractor states"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2411.16959",
+        "https://arxiv.org/html/2611.40282",
+        "https://arxiv.org/html/2609.05376",
+        "https://arxiv.org/html/2609.21650",
+        "https://arxiv.org/html/2608.07895"
+      ]
+    },
+    {
+      "name": "T",
+      "queries": [
+        "robot manipulation VLA temporal history benchmark identical observations different histories memory LIBERO MemBench counterfactual paired histories events",
+        "robot language instruction revision history condition temporal scope retrospective action evaluation manipulation memory event benchmark 2026 instruction correction interaction VLA temporal logic",
+        "LLM agent benchmark temporal scope event memory interactions relative before after trigger constraint ALFWorld embodied agent temporal reasoning history"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2609.27247",
+        "https://arxiv.org/html/2610.04255",
+        "https://arxiv.org/html/2612.08651",
+        "https://arxiv.org/html/2611.02660",
+        "https://arxiv.org/html/2606.18847"
+      ]
+    },
+    {
+      "name": "U",
+      "queries": [
+        "world models robot action ranking accuracy same state policy evaluation pairwise manipulation value prediction VLA benchmarking action candidates 2026",
+        "robot world models rank actions counterfactual action sequences future prediction metrics manipulation RoboWM benchmark value WAM 2026",
+        "\"action ranking\" \"world models\" robot action selection video forward dynamics candidates robotic manipulation pairwise benchmark arxiv",
+        "\"world models\" \"action\" benchmark evaluation \"counterfactual\" robot same initial state intervention ManiWorld VLA 2026"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2612.11970",
+        "https://arxiv.org/html/2608.09298",
+        "https://arxiv.org/html/2604.19092",
+        "https://arxiv.org/html/2611.33745"
+      ]
+    }
+  ]
+}

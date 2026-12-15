@@ -1,0 +1,4 @@
+task,onlyB,guardB,violations,n,wins,losses,ties,delta,p
+all,9,0,16,16,9,0,7,0.5625,0.00390625
+2,1,0,8,8,1,0,7,0.125,1.0
+3,8,0,8,8,8,0,0,1.0,0.0078125

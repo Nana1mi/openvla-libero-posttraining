@@ -1,0 +1,171 @@
+{
+  "date_hk": "2026-12-15",
+  "groups": [
+    {
+      "topic_terms": "LIBERO benchmark release success gripper evaluation failure object held robot post success VLA reward hacking stable placement",
+      "urls": [
+        "https://arxiv.org/abs/2606.04233",
+        "https://www.sota2.com/research/sota/robot-manipulation-on-libero",
+        "https://irvlutd.github.io/LLM-LIBERO/assets/papers/LLM_LIBERO.pdf#page=6",
+        "https://papervantage.com/papers/W7221048195",
+        "https://github.com/bbiyak12e/Libero-Harness-Tuning-IsaacSim/blob/main/docs/benchmark_report_en.md",
+        "https://mast.stanford.edu/pubs/vlalagbench/paper.pdf#page=4",
+        "https://huggingface.co/docs/lerobot/libero",
+        "https://rpent.readthedocs.io/en/latest/rst_source/usage/libero.html",
+        "https://arxiv.org/abs/2609.05178",
+        "https://robo.sinanlab.com/en/benchmarks",
+        "https://www.mdpi.com/2218-6581/15/11/227",
+        "https://mast.stanford.edu/pubs/vlalagbench/paper.pdf#page=15",
+        "https://github.com/Lifelong-Robot-Learning/LIBERO/issues/157",
+        "https://arxiv.org/abs/2606.00773",
+        "https://awesomepapers.io/robotics/leaderboards/LIBERO%20%28VLA%20Manipulation%29/libero",
+        "https://iaie-physicalai.github.io/LIBERO-Industry/",
+        "https://arxiv.org/abs/2607.13818",
+        "https://arxiv.cnoctave.top/pdf/2612.08663#page=12",
+        "https://papervantage.com/papers/W7220456246",
+        "https://arxiv.cnoctave.top/pdf/2611.00634#page=7",
+        "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA5LjA5MjUwdjE",
+        "https://zga-arxiv.unionpdf.com/pdf/2611.41730#page=3"
+      ]
+    },
+    {
+      "topic_terms": "LIBERO gripper false positives success release premature VLA",
+      "urls": [
+        "https://arxiv.cnoctave.top/pdf/2611.33398#page=3",
+        "https://arxiv.org/abs/2611.33398",
+        "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/",
+        "https://borowiecki.dev/pdf/2610.37196#page=12",
+        "https://zga-arxiv.unionpdf.com/pdf/2611.33398#page=2",
+        "https://github.com/HyuanTan/lerobot_far/blob/main/docs/experiments.md",
+        "https://borowiecki.dev/pdf/2603.17808#page=18",
+        "https://shissorobotics.com/experiments/",
+        "https://rasevents.org/uploads/documents/pdfviewer/dc/5e/234869-0033.pdf#page=4",
+        "https://arxiv.cnoctave.top/pdf/2611.33398#page=1",
+        "https://atlasofthepresent.com/en/dossiers/robotics/",
+        "https://rcl-robotics.github.io/Awesome-World-Action-Models/reports/2602.06508/",
+        "https://changhyunchoi.com/paper/p/2612.06941/",
+        "https://hub.valency.io/works/W_8nry2uv9",
+        "https://physlint.com/",
+        "https://www.alphaxiv.org/abs/2510.12710",
+        "https://papervantage.com/papers/W7225637925",
+        "https://acceptodds.com/papers/iclr2027-12076",
+        "https://www.sciencestack.ai/paper/2505.18719"
+      ]
+    },
+    {
+      "topic_terms": "robot manipulation success consecutive steps release place ManiSkill RoboCasa",
+      "urls": [
+        "https://arxiv.cnoctave.top/pdf/2610.00854#page=37",
+        "https://www.mdpi.com/2673-6470/6/4/95",
+        "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA4LjA0NjU3djIjUzQuVDY",
+        "https://github.com/PAI-SG-Library/08_Vol_17_Manipulation_and_Grasping_AI/blob/main/Chapter_11_Manipulation_Benchmarks/Chapter_11_Manipulation_Benchmarks_EN.md",
+        "https://borowiecki.dev/pdf/2611.38430#page=1",
+        "https://github.com/HaoranZhangumich/Awesome-Robotic-Benchmarks/blob/master/domains/manipulation.md",
+        "https://acceptodds.com/papers/iclr2027-39224",
+        "https://openreview.net/pdf/90b655c77d8cbd334bd1624cb8b90aaecd00f81b.pdf#page=9",
+        "https://www.paperpeel.com/paper/2611.30989",
+        "https://openreview.net/pdf/90b655c77d8cbd334bd1624cb8b90aaecd00f81b.pdf#page=17",
+        "https://www.academia.edu/76830324/ManiSkill_Learning_from_Demonstrations_Benchmark_for_Generalizable_Manipulation_Skills",
+        "https://arxiv.cnoctave.top/pdf/2610.00854#page=50",
+        "https://www.researchgate.net/publication/387184544_ManiSkill-HAB_A_Benchmark_for_Low-Level_Manipulation_in_Home_Rearrangement_Tasks",
+        "https://newsagg.parallelogramist.com/articles/37443",
+        "https://arxiv.org/abs/2612.12633",
+        "https://zga-arxiv.unionpdf.com/pdf/2612.01845#page=6",
+        "https://arxiv.org/abs/2611.00734",
+        "https://github.com/pm1255/robot_stack",
+        "https://www.paperpeel.com/paper/2612.02433",
+        "https://arxiv.org/abs/2605.23574",
+        "https://www.paperpeel.com/paper/2611.06475",
+        "https://www.youtube.com/watch?v=VfuCUgFmroI",
+        "https://time.com/article/2026/09/09/ai-is-at-a-turning-point/",
+        "https://www.techradar.com/pro/scaling-smart-how-llm-developers-are-solving-multi-agent-orchestration-bottlenecks",
+        "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+      ]
+    },
+    {
+      "topic_terms": "ManiSkill HAB rearrangement success release place at rest",
+      "urls": [
+        "https://arxiv.org/abs/2412.13211",
+        "https://arxiv.org/pdf/2605.15713#page=5",
+        "https://arxiv.org/pdf/1902.09725#page=1",
+        "https://arxiv.org/pdf/2609.03362#page=9",
+        "https://arxiv.org/pdf/2506.23844#page=10",
+        "https://arxiv.org/pdf/2004.00249#page=7",
+        "https://arxiv.org/pdf/2402.07547#page=18"
+      ]
+    },
+    {
+      "topic_terms": "LLM agent benchmark trajectory verification goal state side effects unauthorized modifications final state",
+      "urls": [
+        "https://arxiv.org/abs/2612.09477",
+        "https://arxiv.org/abs/2610.34167",
+        "https://arxiv.org/abs/2611.40700",
+        "https://arxiv.org/abs/2612.12854",
+        "https://arxiv.org/pdf/2607.06233#page=3",
+        "https://arxiv.org/pdf/2607.14166#page=1",
+        "https://arxiv.org/pdf/2503.12434#page=8",
+        "https://arxiv.org/pdf/2510.23883#page=19",
+        "https://arxiv.org/pdf/2607.06233#page=2",
+        "https://arxiv.org/pdf/2510.23883#page=20"
+      ]
+    },
+    {
+      "topic_terms": "VLA counterfactual masking distractors observation inpainting robot manipulation",
+      "urls": [
+        "https://openreview.net/pdf?id=PAX7FjvyYf#page=3",
+        "https://arxiv.org/abs/2603.24584",
+        "https://openreview.net/pdf/4dd868872f2a19578223b4a403b101e2b5c7bdb9.pdf#page=1",
+        "https://www.mdpi.com/2218-6581/15/10/203",
+        "https://arxiv.org/abs/2603.10340",
+        "https://yy-gx.github.io/LiLo-VLA/static/pdfs/main.pdf#page=4",
+        "https://arxiv.org/abs/2410.01971",
+        "https://acceptodds.com/papers/neurips2026-155296",
+        "https://rasevents.org/uploads/documents/pdfviewer/32/2c/223760-0811.pdf#page=1",
+        "https://vpn.luca-server.com/px/aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA4LjA0Mzk2djE",
+        "https://borowiecki.dev/pdf/2612.03293#page=12",
+        "https://www.researchgate.net/publication/384630452_Run-time_Observation_Interventions_Make_Vision-Language-Action_Models_More_Visually_Robust",
+        "https://arxiv.org/abs/2605.13105",
+        "https://www.alphaxiv.org/mr/abs/2603.24584",
+        "https://rasevents.org/uploads/documents/pdfviewer/f1/2a/232241-3412.pdf#page=2",
+        "https://ijcai.org/proceedings/2026/228",
+        "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA2LjEyMjk5djE",
+        "https://huggingface.co/papers?q=Masked+Visual+Actions",
+        "https://www.alphaxiv.org/audio/2603.24584",
+        "https://www.alphaxiv.org/abs/2605.13105v1",
+        "https://www.chapterpal.com/s/csr0c5lx/what-to-ignore-what-to-react-visually-robust-rl-fine-tuning-of-vla-models",
+        "https://www.youtube.com/watch?v=flNEca29KTI",
+        "https://huggingface.co/papers?q=object+guidance",
+        "https://www.reddit.com/r/robotics/comments/1whjzdd/removed/"
+      ]
+    },
+    {
+      "topic_terms": "VLA counterfactual visual state object reposition inference editing distractor",
+      "urls": [
+        "https://arxiv.org/abs/2410.01971",
+        "https://arxiv.org/abs/2603.24584",
+        "https://arxiv.org/pdf/2608.10600#page=7",
+        "https://arxiv.org/abs/1708.04225",
+        "https://arxiv.org/pdf/2101.12446#page=4",
+        "https://arxiv.org/pdf/2508.05342#page=8",
+        "https://arxiv.org/pdf/1708.09352#page=9",
+        "https://arxiv.org/pdf/2111.13144#page=5",
+        "https://arxiv.org/pdf/2608.10600#page=6"
+      ]
+    },
+    {
+      "topic_terms": "robot manipulation preserve options future goals reversibility switch instruction mid-execution benchmark",
+      "urls": [
+        "https://arxiv.org/abs/2609.30913",
+        "https://arxiv.org/abs/2611.28803",
+        "https://arxiv.org/abs/2506.03574",
+        "https://arxiv.org/abs/2611.34280",
+        "https://arxiv.org/pdf/2202.13330#page=2",
+        "https://arxiv.org/pdf/2609.05519#page=2",
+        "https://arxiv.org/pdf/2609.05519#page=26",
+        "https://arxiv.org/pdf/1911.08927#page=1",
+        "https://arxiv.org/pdf/2008.02610#page=4",
+        "https://arxiv.org/pdf/2003.03516#page=1"
+      ]
+    }
+  ]
+}

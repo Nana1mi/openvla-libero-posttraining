@@ -1,0 +1,8 @@
+arm,reference,n,wins,losses,ties,delta,p_exact,minimum_delete_net
+guided_fwd,fresh_fwd,8,4,1,3,0.375,0.375,2
+guided_fwd,logged_fwd,8,2,2,4,0.0,1.0,-1
+guided_fwd,guided_hard,8,2,2,4,0.0,1.0,-1
+guided_fwd,sft,8,1,1,6,0.0,1.0,-1
+guided_fwd,base,8,3,2,3,0.125,1.0,0
+guided_fwd,logged_hard,8,0,2,6,-0.25,0.5,-2
+guided_hard,fresh_hard,8,2,2,4,0.0,1.0,-1

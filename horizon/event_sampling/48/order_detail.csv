@@ -1,0 +1,17 @@
+task,seed,rep,ok,initial_goals,order,first,sustained,start,lost,reversed_success
+2,97300,0,0,0,first,115,first,115,0,0
+2,97300,1,0,0,neither,-1,neither,-1,0,0
+2,97300,2,1,0,first,108,first,108,0,0
+2,97300,3,0,0,neither,-1,neither,-1,0,0
+2,97301,0,0,0,first,103,first,103,0,0
+2,97301,1,1,0,first,87,first,87,0,0
+2,97301,2,0,0,first,95,first,97,1,0
+2,97301,3,0,0,second,224,second,224,0,0
+2,97302,0,0,0,second,236,second,294,1,0
+2,97302,1,0,0,neither,-1,neither,-1,0,0
+2,97302,2,1,0,first,144,first,144,0,0
+2,97302,3,1,0,first,129,first,129,0,0
+2,97303,0,1,0,first,110,first,136,1,0
+2,97303,1,0,0,second,246,second,252,1,0
+2,97303,2,1,0,first,107,first,124,1,0
+2,97303,3,0,0,first,107,first,110,1,0

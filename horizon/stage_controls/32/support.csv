@@ -1,0 +1,5 @@
+method,nonzero,opposite_to_terminal,changed,duplicate
+terminal,1391,0,0,
+phase,1285,55,1021,
+placement_only_change,1417,55,697,
+closure_only_change,1259,0,324,

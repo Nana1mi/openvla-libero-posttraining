@@ -1,0 +1,6 @@
+group,n,failure,joint_only,supported,joint_break,reverse,one_zero,steps
+all,80,42,0,0,4,0,12,126792
+0,20,13,0,0,0,0,4,33515
+1,20,14,0,0,1,0,2,37176
+2,20,8,0,0,2,0,4,28546
+3,20,7,0,0,1,0,2,27555

@@ -1,0 +1,6 @@
+arm,direction,p,pilot,physical,neutral,holm,passed
+correct,1,0.5,True,True,True,1,False
+wrong,-1,1.0,True,True,False,1,False
+careless,-1,0.75,True,False,False,1,False
+demo,1,0.5,True,False,True,1,False
+feedback,1,0.5,True,True,True,1,False

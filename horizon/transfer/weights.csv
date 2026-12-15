@@ -1,0 +1,7 @@
+arm,path,sha256,early,late
+opsd,pcsd/segment/ck/opsd.pt,c3a13908405668f4ca36ada7a8c269acb8c68f6c64b6ad147e8a6f2180fc521d,opsd,opsd
+late_opsd,pcsd/segment/ck/opsd.pt,c3a13908405668f4ca36ada7a8c269acb8c68f6c64b6ad147e8a6f2180fc521d,base,opsd
+early_opsd,pcsd/segment/ck/opsd.pt,c3a13908405668f4ca36ada7a8c269acb8c68f6c64b6ad147e8a6f2180fc521d,opsd,base
+sft,pcsd/segment/ck/sft.pt,091bbd26ef79e393117c850804bc571886196734209ddfabe743b68a4a049c71,sft,sft
+late_sft,pcsd/segment/ck/sft.pt,091bbd26ef79e393117c850804bc571886196734209ddfabe743b68a4a049c71,base,sft
+early_sft,pcsd/segment/ck/sft.pt,091bbd26ef79e393117c850804bc571886196734209ddfabe743b68a4a049c71,sft,base

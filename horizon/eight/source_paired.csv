@@ -1,0 +1,7 @@
+group,left,right,layouts,net_A,net_B,delta,wins,losses,ties,opposite,p_signflip
+source,fwd,rev,8,1,0,0.0625,1,0,7,1,1.0
+source,scaled,rev,8,-1,0,-0.0625,3,3,2,0,1.0
+source,fwd,teacher,8,1,-2,-0.0625,2,2,4,0,1.0
+source,fwd,sft,8,2,-2,0.0,2,3,3,0,1.0
+source,fwd,base,8,0,-2,-0.125,1,3,4,0,0.75
+source,scaled,base,8,-2,-2,-0.25,1,4,3,0,0.4375

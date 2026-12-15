@@ -1,0 +1,4 @@
+job,arm,reference,layouts,success,ref_success,wins,losses,ties,p_exact,actions,sha256
+prefix_guard,kl,matched,12,10,10,2,2,8,1,31652,11b661a8a18ca4f97eda2e242bfac31033d917c7743961a1f2080f7b59f65142
+stage_eval,phase,grpo,16,11,9,5,3,8,0.7265625,37123,8dd20c657b6c9bfd2085d0fa193b9a84a4c1a326bfbca1fbc4bd2729aaa0f656
+pair_eval,adjacent,grpo,16,8,8,3,3,10,1,39348,4e70f79e6593e123d5b01150a620cb414a706285a1784b7d295d7f75f36094a8

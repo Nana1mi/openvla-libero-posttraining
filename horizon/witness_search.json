@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-14",
+ "scope": "Supplementary nearest neighbors including earlier foundational papers. Ranked search, not exhaustive.",
+ "logs": [
+  {
+   "query": "hindsight relabeling linear temporal logic robot manipulation reward machines counterfactual replay temporal logic goals HER trajectories LTL language constraints",
+   "urls": [
+    "https://arxiv.org/abs/2602.06227",
+    "https://embodiedbook.icsgen-ai.org/part-4-reinforcement-learning-for-embodied-agents/module-18-reward-design-and-goal-specification/section-18.3.html",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39645/43606#page=2",
+    "https://air.unimi.it/retrieve/51949ca4-9b15-4ff9-84bc-859c8aa89d73/39645-Article%20Text-43736-1-2-20260314.pdf#page=2",
+    "https://proceedings.mlr.press/v202/voloshin23a/voloshin23a.pdf#page=1",
+    "https://air.unimi.it/retrieve/51949ca4-9b15-4ff9-84bc-859c8aa89d73/39645-Article%20Text-43736-1-2-20260314.pdf#page=1",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39645/43606#page=1",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39645/43606#page=3",
+    "https://temporalbook.icsgen-ai.org/part-6-sequential-decision-making/module-28-sequence-models-decision/section-28.3.html",
+    "https://en.papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/",
+    "https://lacuna.tiptreesystems.com/work/do-it-for-her-first-order-temporal-logic",
+    "https://www.mdpi.com/2075-1702/10/10/856",
+    "https://robotics.growbotics.ai/glossary/terms/hindsight-experience-replay",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9166217/",
+    "https://arxiv.org/abs/1707.01495",
+    "https://maninae.github.io/cs224r/lectures/lecture12.html",
+    "https://arxiv.org/abs/2108.07887",
+    "https://research.elamur.ai/free/en/papers/andrychowicz-2017-hindsight-experience-replay/",
+    "https://www.alphaxiv.org/abs/2602.06227",
+    "https://notes.amittai.studio/reinforcement-learning/modern-deep-rl/hierarchical-rl-part-2",
+    "https://co-r-e.com/method/first-order-temporal-logic-reward",
+    "https://arxiv.org/abs/2010.03950",
+    "https://en.wikipedia.org/wiki/Linear_temporal_logic",
+    "https://en.wikipedia.org/wiki/Temporal_logic",
+    "https://www.youtube.com/watch?v=26-pJMBO1xQ",
+    "https://www.youtube.com/watch?v=Tmhe33f9mWA",
+    "https://en.wikipedia.org/wiki/Linear_time_property"
+   ]
+  },
+  {
+   "query": "site:arxiv.org reward machines reinforcement learning partially observable events missing labels temporal logic sensors uncertain propositions counterfactual replay",
+   "urls": [
+    "https://arxiv.org/abs/2010.03950",
+    "https://arxiv.org/abs/2204.11833",
+    "https://arxiv.org/abs/2112.09477",
+    "https://arxiv.org/pdf/2506.01755#page=13",
+    "https://arxiv.org/pdf/2505.11708#page=15",
+    "https://arxiv.org/abs/2303.02135",
+    "https://arxiv.org/pdf/1106.0221#page=21",
+    "https://arxiv.org/pdf/1906.03218#page=1",
+    "https://arxiv.org/pdf/2505.11708#page=23",
+    "https://arxiv.org/pdf/2109.07259#page=1"
+   ]
+  },
+  {
+   "query": "site:arxiv.org hindsight instruction relabeling robot action trajectory contact order constraints language manipulation active queries demonstration gathering VLA",
+   "urls": [
+    "https://arxiv.org/pdf/2608.07895#page=1",
+    "https://arxiv.org/abs/2508.13446",
+    "https://arxiv.org/abs/2307.00117",
+    "https://arxiv.org/pdf/2608.08273#page=6",
+    "https://arxiv.org/abs/2606.12978",
+    "https://arxiv.org/pdf/2608.07895#page=4",
+    "https://arxiv.org/pdf/2508.05342#page=1",
+    "https://arxiv.org/pdf/2112.04289#page=4",
+    "https://arxiv.org/pdf/2008.02610#page=10",
+    "https://arxiv.org/abs/2609.05369"
+   ]
+  },
+  {
+   "query": "robot manipulation active learning acquiring demonstrations uncertainty task constraints violation queries temporal logic specifications 2024 2025 2026",
+   "urls": [
+    "https://eurekamag.com/research/110/632/110632699.php",
+    "https://m.booksci.cn/literature/149538670.htm",
+    "https://arxiv.org/abs/2409.07091",
+    "https://publications.idiap.ch/attachments/papers/2024/Zhang_IEEERA-L_2024.pdf#page=1",
+    "https://ecai25doctoralconsortium.github.io/papers/ECAI-2025-DC_paper_24.pdf#page=2",
+    "https://arxiv.org/abs/2609.34270",
+    "https://arxiv.org/abs/2501.07507",
+    "https://link.springer.com/article/10.1007/s44248-026-00120-3",
+    "https://www.youtube.com/watch?v=b2iN3keWUgk",
+    "https://arxiv.org/abs/2403.16953",
+    "https://journals.sagepub.com/doi/pdf/10.1177/02783649251352112#page=1",
+    "https://repository.tudelft.nl/record/uuid%3Af2fc909c-49bf-46ed-880a-32743f1a6a8e",
+    "https://www.mdpi.com/1424-8220/26/17/5595",
+    "https://kavrakilab.org/publications/sobti2023-temporal-task.pdf#page=2",
+    "https://pure.tudelft.nl/ws/portalfiles/portal/254438195/4616_ASkDAgger_Active_Skill_le.pdf#page=2",
+    "https://ustc-icr.github.io/Papers/Conference/%5B55%5D_IROS2024_Zhang.pdf#page=1",
+    "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/aie2.70021",
+    "https://www.sciencedirect.com/science/article/pii/S0925231226030821",
+    "https://www.youtube.com/watch?v=GhhNR1Dj8hA",
+    "https://www.livescience.com/technology/robotics/new-ai-technique-helps-robots-complete-tasks-twice-as-fast-by-letting-them-think-ahead",
+    "https://www.livescience.com/technology/robotics/mits-new-ai-can-teach-itself-to-control-robots-by-watching-the-world-through-their-eyes-it-only-needs-a-single-camera",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-controlled-robot-arms-attempted-harmful-tasks-97-percent-of-the-time-experiments-included-stabbing-a-baby-doll-mixing-chemicals-openai-and-anthropic-models-try-mixing-bleach-and-stabbing-dolls-without-jailbreaks",
+    "https://www.lemonde.fr/en/science/article/2025/02/09/how-far-will-artificial-intelligence-go_6737951_10.html"
+   ]
+  },
+  {
+   "query": "site:arxiv.org order of contact interactions partial observations hindsight safety constraints goal relabeling offline robotics manipulation action robot skill 2026",
+   "urls": [
+    "https://arxiv.org/abs/2606.09476",
+    "https://arxiv.org/abs/2104.07749",
+    "https://arxiv.org/pdf/2609.13234#page=6",
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2609.05519#page=4",
+    "https://arxiv.org/abs/2603.10572",
+    "https://arxiv.org/pdf/2209.10342#page=11",
+    "https://arxiv.org/pdf/2609.05519#page=1",
+    "https://arxiv.org/pdf/2102.11051#page=2",
+    "https://arxiv.org/abs/1609.09001"
+   ]
+  },
+  {
+   "query": "\"Actively Learning Task Constraints\" failed demonstrations robotics task constraints DOI feasible Park | active acquisition language-conditioned demonstrations robot policy learning active sampling command selection data collection goal-conditioned robot manipulation arxiv 2025 2026",
+   "urls": [
+    "https://eurekamag.com/research/110/632/110632699.php",
+    "https://www.scilit.com/publications/d315d6b3a5aef63e859fb7c230a4f747",
+    "https://arxiv.org/abs/2609.33007",
+    "https://github.com/epfl-lasa/Actively_Learning_Constraints_from_Failed_Demonstrations",
+    "https://arxiv.org/abs/2606.23617",
+    "https://huggingface.co/buckets/nielsr/arxiv-chandra-ocr-full-markdown-20260406/tree/2307/2307.14535.md",
+    "https://arxiv.org/abs/2307.14535",
+    "https://openreview.net/pdf?id=qrunrYWMFF#page=1",
+    "https://openreview.net/pdf?id=QehDHsP3WT#page=1",
+    "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9wcm9jZWVkaW5ncy5tbHIucHJlc3MvdjIyOS9oYTIzYS9oYTIzYS5wZGY#page=1",
+    "https://proceedings.mlr.press/v229/ha23a/ha23a.pdf#page=1",
+    "https://www.researchgate.net/publication/390080852_Long-Horizon_Language-Conditioned_Imitation_Learning_for_Robotic_Manipulation",
+    "https://www.computer.org/csdl/proceedings-article/ic3/2025/11290137/2cTzyFCKxzO",
+    "https://arxiv.org/abs/2211.11736",
+    "https://www.alphaxiv.org/abs/2606.23617",
+    "https://www.sciencedirect.com/science/article/pii/S0925231226030821",
+    "https://hongsong-wang.github.io/CoRL2026/",
+    "https://ecai25doctoralconsortium.github.io/papers/ECAI-2025-DC_paper_24.pdf#page=2",
+    "https://patents.google.com/patent/US12528186B2/en",
+    "https://www.computer.org/csdl/proceedings/2009/cgo/12OmNzahck1",
+    "https://borowiecki.dev/pdf/2612.02433#page=1",
+    "https://www.youtube.com/watch?v=vq2oJv8b9ws",
+    "https://www.youtube.com/watch?v=ZbEFaKHqeMc",
+    "https://www.livescience.com/technology/robotics/mits-new-ai-can-teach-itself-to-control-robots-by-watching-the-world-through-their-eyes-it-only-needs-a-single-camera",
+    "https://www.livescience.com/technology/robotics/new-ai-technique-helps-robots-complete-tasks-twice-as-fast-by-letting-them-think-ahead",
+    "https://www.lemonde.fr/en/science/article/2025/02/09/how-far-will-artificial-intelligence-go_6737951_10.html"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+task,seed,arm,phase,limit,text
+2,119300,home,home,384,put the yellow and white mug on the right plate
+2,119301,home,home,384,put the yellow and white mug on the right plate
+2,119302,home,home,384,put the yellow and white mug on the right plate
+2,119303,home,home,384,put the yellow and white mug on the right plate
+2,119304,home,home,384,put the yellow and white mug on the right plate
+2,119305,home,home,384,put the yellow and white mug on the right plate
+2,119306,home,home,384,put the yellow and white mug on the right plate
+2,119307,home,home,384,put the yellow and white mug on the right plate
+2,119300,plate,plate,192,put the yellow and white mug on the right plate
+2,119301,plate,plate,192,put the yellow and white mug on the right plate
+2,119302,plate,plate,192,put the yellow and white mug on the right plate
+2,119303,plate,plate,192,put the yellow and white mug on the right plate
+2,119304,plate,plate,192,put the yellow and white mug on the right plate
+2,119305,plate,plate,192,put the yellow and white mug on the right plate
+2,119306,plate,plate,192,put the yellow and white mug on the right plate
+2,119307,plate,plate,192,put the yellow and white mug on the right plate
+2,119300,near,near,192,put the yellow and white mug on the right plate
+2,119301,near,near,192,put the yellow and white mug on the right plate
+2,119302,near,near,192,put the yellow and white mug on the right plate
+2,119303,near,near,192,put the yellow and white mug on the right plate
+2,119304,near,near,192,put the yellow and white mug on the right plate
+2,119305,near,near,192,put the yellow and white mug on the right plate
+2,119306,near,near,192,put the yellow and white mug on the right plate
+2,119307,near,near,192,put the yellow and white mug on the right plate
+2,119300,both,both,192,put the yellow and white mug on the right plate
+2,119301,both,both,192,put the yellow and white mug on the right plate
+2,119302,both,both,192,put the yellow and white mug on the right plate
+2,119303,both,both,192,put the yellow and white mug on the right plate
+2,119304,both,both,192,put the yellow and white mug on the right plate
+2,119305,both,both,192,put the yellow and white mug on the right plate
+2,119306,both,both,192,put the yellow and white mug on the right plate
+2,119307,both,both,192,put the yellow and white mug on the right plate
+2,119300,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119301,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119302,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119303,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119304,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119305,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119306,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119307,homeAB,home,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119300,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119301,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119302,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119303,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119304,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119305,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119306,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+2,119307,plateAB,plate,192,put the white mug on the left plate and put the yellow and white mug on the right plate
+3,119400,home,home,384,put the chocolate pudding to the right of the plate
+3,119401,home,home,384,put the chocolate pudding to the right of the plate
+3,119402,home,home,384,put the chocolate pudding to the right of the plate
+3,119403,home,home,384,put the chocolate pudding to the right of the plate
+3,119404,home,home,384,put the chocolate pudding to the right of the plate
+3,119405,home,home,384,put the chocolate pudding to the right of the plate
+3,119406,home,home,384,put the chocolate pudding to the right of the plate
+3,119407,home,home,384,put the chocolate pudding to the right of the plate
+3,119400,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119401,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119402,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119403,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119404,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119405,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119406,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119407,plate,plate,192,put the chocolate pudding to the right of the plate
+3,119400,near,near,192,put the chocolate pudding to the right of the plate
+3,119401,near,near,192,put the chocolate pudding to the right of the plate
+3,119402,near,near,192,put the chocolate pudding to the right of the plate
+3,119403,near,near,192,put the chocolate pudding to the right of the plate
+3,119404,near,near,192,put the chocolate pudding to the right of the plate
+3,119405,near,near,192,put the chocolate pudding to the right of the plate
+3,119406,near,near,192,put the chocolate pudding to the right of the plate
+3,119407,near,near,192,put the chocolate pudding to the right of the plate
+3,119400,both,both,192,put the chocolate pudding to the right of the plate
+3,119401,both,both,192,put the chocolate pudding to the right of the plate
+3,119402,both,both,192,put the chocolate pudding to the right of the plate
+3,119403,both,both,192,put the chocolate pudding to the right of the plate
+3,119404,both,both,192,put the chocolate pudding to the right of the plate
+3,119405,both,both,192,put the chocolate pudding to the right of the plate
+3,119406,both,both,192,put the chocolate pudding to the right of the plate
+3,119407,both,both,192,put the chocolate pudding to the right of the plate
+3,119400,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119401,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119402,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119403,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119404,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119405,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119406,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119407,homeAB,home,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119400,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119401,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119402,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119403,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119404,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119405,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119406,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate
+3,119407,plateAB,plate,192,put the white mug on the plate and put the chocolate pudding to the right of the plate

@@ -1,0 +1,16 @@
+task,arm,reference,n,wins,losses,ties,delta,p_exact,never_in,outside_at_end,inside_open,ok
+-1,phase,grpo,16,5,3,8,0.125,0.7265625,-1,-1,0,2
+-1,phase,sft,16,4,2,10,0.125,0.6875,-2,1,-1,2
+-1,phase,base,16,3,1,12,0.125,0.625,1,0,-3,2
+-1,phase,placement_only_change,16,5,2,9,0.1875,0.453125,-1,0,-2,3
+-1,phase,closure_only_change,16,4,2,10,0.125,0.6875,-3,0,1,2
+0,phase,grpo,8,4,1,3,0.375,0.375,-3,1,-1,3
+0,phase,sft,8,3,0,5,0.375,0.25,-3,1,-1,3
+0,phase,base,8,2,0,6,0.25,0.5,0,1,-3,2
+0,phase,placement_only_change,8,4,1,3,0.375,0.375,-3,1,-1,3
+0,phase,closure_only_change,8,3,1,4,0.25,0.625,-3,1,0,2
+1,phase,grpo,8,1,2,5,-0.125,1.0,2,-2,1,-1
+1,phase,sft,8,1,2,5,-0.125,1.0,1,0,0,-1
+1,phase,base,8,1,1,6,0.0,1.0,1,-1,0,0
+1,phase,placement_only_change,8,1,1,6,0.0,1.0,2,-1,-1,0
+1,phase,closure_only_change,8,1,1,6,0.0,1.0,0,-1,1,0

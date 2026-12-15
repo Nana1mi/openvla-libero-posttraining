@@ -1,0 +1,5 @@
+task,column,name,successes,mixed,ok,n,frames,changes,cancelled_pairs,sampled_change_actions,cached_positive,ever_positive,missed_nonterminal,terminal_only
+0,0,close,2 3 2 1,4,8,6195,779,9,0,2,1,9,0,8
+0,1,in,2 3 2 1,4,8,6195,779,15,1,1,13,13,0,0
+1,0,in,2 2 3 0,3,7,6954,872,11,0,2,9,9,0,0
+1,1,close,2 2 3 0,3,7,6954,872,7,0,0,0,7,0,7

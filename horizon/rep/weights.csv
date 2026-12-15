@@ -1,0 +1,6 @@
+arm,path,sha256
+sft,pcsd/segment/ck/sft.pt,091bbd26ef79e393117c850804bc571886196734209ddfabe743b68a4a049c71
+opsd,pcsd/segment/ck/opsd.pt,c3a13908405668f4ca36ada7a8c269acb8c68f6c64b6ad147e8a6f2180fc521d
+soft_success,horizon/rep/ck/soft_success.pt,7a5714b5291cdf99b7b062997c2346d601c2e47d8b47d28d69fd8199bcacb83d
+route,pcsd/segment/ck/route.pt,72fe618c04382756739f99ea148366e354ad559c72414e5ce60161f11d0718b8
+grpo,pcsd/segment/ck/grpo.pt,56bc901ac89bcf943fa58aca592098b1400d09e91bd9365f2a3718c398bf3a89

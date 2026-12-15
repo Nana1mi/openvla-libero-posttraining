@@ -1,0 +1,3 @@
+task,trajectories,start_closed,start_in,empty_occupancy,empty_frames,empty_event,empty_count,empty_reopened,insert_count,lost_in,loss_count,reinserted,ok,terminal_in,terminal_closed,after_insert,together,already_closed,recovered_empty,recovered_loss
+0,16,0,0,1,298,1,1,0,14,1,1,1,8,13,9,8,0,0,0,1
+1,16,0,0,0,0,0,0,0,10,1,1,1,7,9,7,7,0,0,0,0

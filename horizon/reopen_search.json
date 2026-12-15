@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "queries": [
+    "site:arxiv.org robot policies \"reversal\" reversing actions demonstrations opening closing reversible manipulation VLA reverse replay undo operation",
+    "site:arxiv.org \"mid-execution\" \"instruction\" robot \"recovery\" dynamic update VLA LIBERO undo correction switch language baseline 2026",
+    "site:arxiv.org interactive language robot goals interruption correction replan backward recovery undo trajectories inverse actions manipulation VLA 2026",
+    "site:arxiv.org/abs robot \"reversibility\" \"recovery\" manipulation reverse actions self supervision learning resets autonomous reinforcement learning 2025 2026",
+    "site:arxiv.org \"undo\" robot manipulation \"reverse\" replay backwards recovery learning policies opening drawers data augmentation reversible robotics",
+    "robot VLA rollback restoring state mid-task interruption rewind recovery LIBERO ReSteer VLA language corrections switch policy simulation 2026"
+  ],
+  "full_text_targets": [
+    "https://arxiv.org/html/2609.30913",
+    "https://arxiv.org/html/2610.32941",
+    "https://arxiv.org/html/2609.26313",
+    "https://arxiv.org/html/2611.34538",
+    "https://arxiv.org/html/2611.31868",
+    "https://arxiv.org/html/2609.17745"
+  ],
+  "passages": {
+    "2609.30913": "re-entry",
+    "2610.32941": "reverse",
+    "2609.26313": "rollback",
+    "2611.34538": "release",
+    "2611.31868": "paired",
+    "2609.17745": "abstract only"
+  }
+}

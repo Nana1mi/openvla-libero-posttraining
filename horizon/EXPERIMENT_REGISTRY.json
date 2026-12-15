@@ -1,0 +1,328 @@
+{
+  "snapshot": "2026-12-15",
+  "runs": [
+    {
+      "id": "option",
+      "status": "144/144 verified; choice gate not met",
+      "protocol": "option_protocol.md",
+      "result_report": "option_results.md"
+    },
+    {
+      "id": "renew",
+      "status": "64/64 training samples verified; fit verified; held-out results pending",
+      "protocol": "renew_protocol.md"
+    },
+    {
+      "id": "retry",
+      "status": "verified 240/240; failure retry archived; single-task fresh signal unconfirmed",
+      "protocol": "retry_protocol.md",
+      "result_report": "retry_results.md"
+    },
+    {
+      "id": "credit",
+      "status": "verified 320/320, no joint-only rescue; archived",
+      "protocol": "credit_protocol.md",
+      "result_report": "credit_results.md"
+    },
+    {
+      "id": "binding",
+      "status": "verified 96/96; insufficient joint direct support; archived",
+      "protocol": "binding_protocol.md",
+      "result_report": "binding_results.md"
+    },
+    {
+      "id": "delay",
+      "status": "verified 180/180, both directions failed expansion threshold; archive selection rule",
+      "protocol": "delay_protocol.md",
+      "result_report": "delay_results.md"
+    },
+    {
+      "id": "bystander",
+      "status": "verified 36/36 CPU replays; insufficient contrasting evidence, archived",
+      "protocol": "bystander_protocol.md",
+      "result_report": "bystander_results.md"
+    },
+    {
+      "id": "switch64",
+      "status": "verified 80/80, B gains in one task only; archived",
+      "protocol": "switch64_protocol.md",
+      "result_report": "switch64_results.md"
+    },
+    {
+      "id": "handoff",
+      "status": "verified 312/312, both conditions below minimum; archived",
+      "protocol": "handoff_protocol.md",
+      "result_report": "handoff_results.md"
+    },
+    {
+      "id": "probe2",
+      "status": "verified, failed cross-task gate; archive original SRPO transfer",
+      "protocol": "probe2.md",
+      "result_report": "probe2_results.md"
+    },
+    {
+      "id": "online2",
+      "status": "complete and verified; did not replicate, expansion gate failed",
+      "protocol": "online2_protocol.md",
+      "result_report": "online2_results.md"
+    },
+    {
+      "id": "original_srpo",
+      "status": "complete and verified, first screen threshold met, advance to online2",
+      "protocol": "original_protocol.md",
+      "result_report": "original_results.md"
+    },
+    {
+      "id": "reopen",
+      "status": "verified; no active reopening, candidate separate, no adaptation"
+    },
+    {
+      "id": "cancel",
+      "status": "verified; endpoint distinction passed, no evidence of distinct optimal policies"
+    },
+    {
+      "id": "value",
+      "status": "verified; no goal reversals, do not train policy on this set"
+    },
+    {
+      "id": "revision",
+      "status": "verified post-hoc only; simple interval span sufficient here"
+    },
+    {
+      "id": "transport_eval",
+      "status": "verified; training screen failed, archived"
+    },
+    {
+      "id": "entry_eval",
+      "status": "verified; A configuration screen passed, language interaction unsupported"
+    },
+    {
+      "id": "access_eval",
+      "status": "verified; stage screen passed, no evidence single instruction improves over conjunction"
+    },
+    {
+      "id": "isolate_eval",
+      "status": "verified; failed screen; reverse SRPO configuration archived"
+    },
+    {
+      "id": "scope_eval",
+      "status": "verified; failed single-object support screen; no composition training"
+    },
+    {
+      "id": "witness",
+      "status": "verified; no new GPU use"
+    },
+    {
+      "id": "temporal_probe",
+      "status": "verified"
+    },
+    {
+      "id": "persist_eval",
+      "status": "verified; failed the prespecified screen; no expansion"
+    },
+    {
+      "id": "retest_pool",
+      "status": "verified; training only"
+    },
+    {
+      "id": "retest_eval",
+      "status": "verified; replication stopped at entropy gate"
+    },
+    {
+      "id": "clause_eval",
+      "status": "verified; passed exploratory screen; separate replication launched"
+    },
+    {
+      "id": "sign_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "prompt_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "sign_split",
+      "status": "verified"
+    },
+    {
+      "id": "entropy_pools",
+      "status": "verified"
+    },
+    {
+      "id": "duration_scale",
+      "status": "verified CPU"
+    },
+    {
+      "id": "duration_fixed",
+      "status": "verified exit=0, no scale-up"
+    },
+    {
+      "id": "duration",
+      "status": "verified CPU"
+    },
+    {
+      "id": "pairing_fixed",
+      "status": "verified exit=0, no scale-up"
+    },
+    {
+      "id": "pairing",
+      "status": "verified CPU"
+    },
+    {
+      "id": "block31",
+      "status": "two rows adapters trained and verified on CPU; internal pending GPU cache"
+    },
+    {
+      "id": "block_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "tilt",
+      "status": "trained and verified CPU"
+    },
+    {
+      "id": "tilt_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "swap_cv",
+      "status": "verified CPU"
+    },
+    {
+      "id": "readout",
+      "status": "CPU trained and verified"
+    },
+    {
+      "id": "swap_fit",
+      "status": "trained and verified CPU"
+    },
+    {
+      "id": "swap_eval",
+      "status": "verified; exploratory gate passed"
+    },
+    {
+      "id": "breadth_eval",
+      "status": "verified, no scale-up"
+    },
+    {
+      "id": "breadth_rehearsal",
+      "status": "trained and CPU verified"
+    },
+    {
+      "id": "breadth_heads",
+      "status": "verified"
+    },
+    {
+      "id": "breadth",
+      "status": "verified"
+    },
+    {
+      "id": "mass_suffix",
+      "status": "verified"
+    },
+    {
+      "id": "pair_mass",
+      "status": "trained and verified on CPU"
+    },
+    {
+      "id": "pair_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "stage_controls",
+      "status": "trained and independently checked on CPU"
+    },
+    {
+      "id": "stage_eval",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "stride_anchor",
+      "status": "complete CPU only"
+    },
+    {
+      "id": "risk_kitchen",
+      "status": "completed CPU training and verification"
+    },
+    {
+      "id": "risk_rehearsal",
+      "status": "completed; verified CPU training, no rollout"
+    },
+    {
+      "id": "risk_back",
+      "status": "completed CPU gradient check"
+    },
+    {
+      "id": "prefix_guard",
+      "status": "verified; no scale-up"
+    },
+    {
+      "id": "path_support",
+      "status": "complete CPU analysis"
+    },
+    {
+      "id": "prefix_gain",
+      "status": "completed"
+    },
+    {
+      "id": "prefix_paths",
+      "status": "verified 12:10:11; no expansion"
+    },
+    {
+      "id": "prefix_overlap",
+      "status": "completed"
+    },
+    {
+      "id": "eight",
+      "status": "verified 11:22:29"
+    },
+    {
+      "id": "retention",
+      "status": "complete"
+    },
+    {
+      "id": "balance",
+      "status": "verified 10:20:09; E archived"
+    },
+    {
+      "id": "marginal",
+      "status": "CPU training complete"
+    },
+    {
+      "id": "complement",
+      "status": "completed CPU training, no new rollout"
+    },
+    {
+      "id": "match_drift",
+      "status": "completed"
+    },
+    {
+      "id": "packet_regression",
+      "status": "passed"
+    },
+    {
+      "id": "branch",
+      "status": "verified 09:06:32; D archived"
+    },
+    {
+      "id": "layout_cv",
+      "status": "completed"
+    },
+    {
+      "id": "expand",
+      "status": "verified 08:17:19"
+    },
+    {
+      "id": "transfer",
+      "status": "verified 07:43:46"
+    },
+    {
+      "id": "rep",
+      "status": "completed and audited"
+    },
+    {
+      "id": "curve",
+      "status": "completed and audited"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+seed,left,right,first,steps,left_ok,right_ok
+96100,base,late_opsd,135,135,0,0
+96100,opsd,early_opsd,146,146,0,1
+96100,base,late_sft,135,135,0,0
+96100,sft,early_sft,-1,520,0,0
+96101,base,late_opsd,144,144,1,1
+96101,opsd,early_opsd,156,156,1,0
+96101,base,late_sft,144,144,1,1
+96101,sft,early_sft,144,144,1,1
+96102,base,late_opsd,150,150,1,1
+96102,opsd,early_opsd,-1,520,0,0
+96102,base,late_sft,150,150,1,1
+96102,sft,early_sft,146,146,1,1

@@ -1,0 +1,162 @@
+{
+  "date_hk": "2026-12-15",
+  "groups": [
+    {
+      "topic": "VLA data selection trajectory difficulty",
+      "urls": [
+        "https://arxiv.org/abs/2605.16154",
+        "https://arxiv.org/abs/2607.06442",
+        "https://arxiv.org/abs/2611.41252",
+        "https://arxiv.org/abs/2611.20460",
+        "https://arxiv.org/pdf/2506.17639#page=6",
+        "https://arxiv.org/pdf/2506.17639#page=4",
+        "https://arxiv.org/pdf/2506.17639#page=5",
+        "https://arxiv.org/pdf/2609.13234#page=12",
+        "https://arxiv.org/pdf/2609.13234#page=13",
+        "https://arxiv.org/pdf/2206.04372#page=3"
+      ]
+    },
+    {
+      "topic": "one-shot RLVR and minimal data robot policies",
+      "urls": [
+        "https://arxiv.org/abs/2504.20571",
+        "https://arxiv.org/abs/2605.28631",
+        "https://arxiv.org/abs/2608.11363",
+        "https://arxiv.org/abs/2605.01823",
+        "https://arxiv.org/pdf/2511.10110#page=3",
+        "https://arxiv.org/pdf/2503.12989#page=8",
+        "https://arxiv.org/pdf/1707.04192#page=2",
+        "https://arxiv.org/pdf/2606.16888#page=1",
+        "https://arxiv.org/pdf/2109.06826#page=1",
+        "https://arxiv.org/pdf/2507.00218#page=11"
+      ]
+    },
+    {
+      "topic": "incomplete feedback and adaptive rollout horizon",
+      "urls": [
+        "https://arxiv.org/abs/2609.28838",
+        "https://arxiv.org/abs/2610.32431",
+        "https://arxiv.org/abs/2606.17043",
+        "https://arxiv.org/abs/2610.16517",
+        "https://arxiv.org/pdf/2604.03905#page=10",
+        "https://arxiv.org/pdf/2609.13234#page=11",
+        "https://arxiv.org/pdf/2506.17639#page=4",
+        "https://arxiv.org/pdf/2506.17639#page=6",
+        "https://arxiv.org/pdf/2604.03905#page=8",
+        "https://arxiv.org/pdf/2609.13234#page=12"
+      ]
+    },
+    {
+      "topic": "truncated trajectories and censoring",
+      "urls": [
+        "https://arxiv.org/pdf/2604.03905#page=10",
+        "https://arxiv.org/pdf/2604.03905#page=8",
+        "https://arxiv.org/pdf/1209.5183#page=4",
+        "https://arxiv.org/pdf/2609.13234#page=12",
+        "https://arxiv.org/pdf/2408.17380#page=10",
+        "https://arxiv.org/pdf/2503.17386#page=25"
+      ]
+    },
+    {
+      "topic": "LLM RLVR long rollouts selective continuation",
+      "urls": [
+        "https://openreview.net/pdf?id=yrmhzWg3MK#page=11",
+        "https://openreview.net/attachment?id=yrmhzWg3MK&name=pdf#page=1",
+        "https://lemma-public-asset.analemma.ai/online/fars/live/live_live_20260213/idea_36b17d4e-ccf0-42c5-9e36-fc9d71b86bb2/main.pdf#page=3",
+        "https://lemma-public-asset.analemma.ai/online/fars/live/live_live_20260213/idea_36b17d4e-ccf0-42c5-9e36-fc9d71b86bb2/main.pdf#page=1",
+        "https://arxiv.cnoctave.top/pdf/2611.26172#page=6",
+        "https://openreview.net/pdf/7454d4e826fe1adf1de8aa1e1c683ff03153c24d.pdf#page=3",
+        "https://acceptodds.com/papers/iclr2027-51355",
+        "https://ajing.github.io/posts/2026-08-14-agent-rl-reproducible-closed-loop/",
+        "https://huggingface.co/papers?q=difficulty-adaptive+rollout",
+        "https://huggingface.co/papers?q=Efficient+Selective+Rollout",
+        "https://vladkulikov.com/courses/rl-for-llm/module-11/",
+        "https://paperity.org/p/379292987/early-verdicts-better-budgets-sequential-adaptive-rollout-allocation-for-compute",
+        "https://ofia-docs.france-ioi.org/huggingface/papers?q=rollout+errors",
+        "https://arxiv-troller.com/?q=paper%3A+2605.00425",
+        "https://huggingface.co/papers?q=RLVR+rollouts",
+        "https://mlsysbook.ai/vol3/17_rlvr/17_rlvr.html",
+        "https://huggingface.co/papers?q=generation+roll-out",
+        "https://huggingface.co/papers?q=outcome-consistent+rollouts"
+      ]
+    },
+    {
+      "topic": "VLA selection and duration",
+      "urls": [
+        "https://arxiv.org/abs/2605.16154",
+        "https://github.com/verl-project/verl-vla/blob/main/docs/reinforcement-learning/dsrl/pi05/libero-spatial.md",
+        "https://www.linhao.me/pdf/rss26-rlinf-vla.pdf#page=8",
+        "https://openreview.net/pdf/8b4e500f7eef07f1296037f276b0585dfb39749e.pdf#page=15",
+        "https://www.researchgate.net/publication/403866712_Observation_Surprise_as_a_Curriculum_Signal_for_Prioritized_Demonstration_Selection_in_VLA_Specialization",
+        "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/b7/6f/b76fbbd8a943ab679df56bd42bd538da6c6725bd19ac231fbdce89e114ff3da3.pdf#page=20",
+        "https://www.researchgate.net/publication/403489126_Diminishing_Returns_in_Demonstration_Scaling_Empirical_Saturation_Curves_for_VLA_Fine-Tuning_Across_Task_Complexity_Tiers",
+        "https://id.scribd.com/document/1034354007/2604-28192v1",
+        "https://raw.githubusercontent.com/mlresearch/v305/main/assets/wen25b/wen25b.pdf#page=6",
+        "https://hub.valency.io/works/W_wczeqg68",
+        "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/7e/ba/7eba5b42528e1bbbf1b652166df059f5aa8240810683c0b905fb00c96f15974b.pdf#page=9",
+        "https://www.researchgate.net/publication/386454973_Diffusion-VLA_Scaling_Robot_Foundation_Models_via_Unified_Diffusion_and_Autoregression",
+        "https://www.researchgate.net/publication/396330792_RLinf-VLA_A_Unified_and_Efficient_Framework_for_VLARL_Training?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJzY2llbnRpZmljQ29udHJpYnV0aW9ucyIsInByZXZpb3VzUGFnZSI6bnVsbCwic3ViUGFnZSI6bnVsbH19",
+        "https://zga-arxiv.unionpdf.com/pdf/2612.12927#page=3",
+        "https://acceptodds.com/papers/iclr2027-44425",
+        "https://hub.valency.io/works/W_4d5pnd9r_v1",
+        "https://knowra.app/digest/robot-learning-and-vla/2026-w49",
+        "https://www.mdpi.com/1424-8220/26/14/4655",
+        "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjEyLjA5NTk4djE",
+        "https://www.livescience.com/technology/robotics/new-ai-technique-helps-robots-complete-tasks-twice-as-fast-by-letting-them-think-ahead"
+      ]
+    },
+    {
+      "topic": "VLA rollout termination and progress",
+      "urls": [
+        "https://arxiv.cnoctave.top/pdf/2610.19517#page=5",
+        "https://www.linhao.me/pdf/rss26-rlinf-vla.pdf#page=13",
+        "https://docs.pytorch.org/rl/main/reference/generated/torchrl.envs.LiberoWrapper.html",
+        "https://github.com/eye-code-team/vla-optimization/blob/main/eval_libero_rollout.py",
+        "https://arxiv.cnoctave.top/pdf/2612.06941#page=9",
+        "https://www.tempodimare.com/?_=%2Fhtml%2F2510.06710v3%23nIKhFiPUZajrdh0GkGynKZM%3D",
+        "https://openreview.net/pdf/59efed0dc840bf0fc3ad806f021c851a2d2d77ea.pdf#page=17",
+        "https://www.researchgate.net/publication/400812540_ALOE_Action-Level_Off-Policy_Evaluation_for_Vision-Language-Action_Model_Post-Training?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJzY2llbnRpZmljQ29udHJpYnV0aW9ucyIsInByZXZpb3VzUGFnZSI6bnVsbCwic3ViUGFnZSI6bnVsbH19",
+        "https://arxiv.cnoctave.top/pdf/2610.32431#page=14",
+        "https://zga-arxiv.unionpdf.com/pdf/2609.32698#page=18",
+        "https://github.com/BlackMirean/FlowVLA-RL/blob/main/REPORT.md",
+        "https://bytez.com/docs/arxiv/2605.16154/paper",
+        "https://www.paperpeel.com/paper/2610.19517",
+        "https://git.mitgai.net/ai-hpc/ai-hardware-engineer-roadmap/blob/main/Phase%205%20-%20Advanced%20Topics%20and%20Specialization/Track%20D%20-%20Robotics/Deep%20RL%20for%20Robot%20Learning/Lecture-11.md",
+        "https://acceptodds.com/papers/neurips2026-150396",
+        "https://www.personscan.online/?_=%2FRLinf%2FRLinf%2Fblob%2Fmain%2Fdocs%2Fsource-en%2Frst_source%2Fexamples%2Fembodied%2Fwan.rst%23jQvmX2kWYmD2G1%2FPg3t6Q4oS",
+        "https://huggingface.co/papers?q=closed-loop+rollouts",
+        "https://papervantage.com/papers/W7221566867"
+      ]
+    },
+    {
+      "topic": "early abort robot manipulation training",
+      "urls": [
+        "https://arxiv.org/pdf/2609.13234#page=12",
+        "https://arxiv.org/pdf/2010.08669#page=1",
+        "https://arxiv.org/pdf/2102.02915#page=13",
+        "https://arxiv.org/pdf/1911.08927#page=1",
+        "https://arxiv.org/pdf/2310.17552#page=2",
+        "https://arxiv.org/pdf/2609.13234#page=8",
+        "https://arxiv.org/abs/1610.00633"
+      ]
+    },
+    {
+      "topic": "failure preemption LIBERO",
+      "urls": [
+        "https://arxiv.org/pdf/2005.10195#page=5",
+        "https://arxiv.org/pdf/2012.05810#page=30",
+        "https://arxiv.org/pdf/2107.08588#page=2",
+        "https://arxiv.org/pdf/2506.15700#page=14",
+        "https://arxiv.org/pdf/2107.08588#page=1",
+        "https://arxiv.org/pdf/2209.14032#page=7"
+      ]
+    },
+    {
+      "topic": "RLVR pruning and truncation",
+      "urls": [
+        "https://arxiv.org/pdf/2005.10195#page=5",
+        "https://arxiv.org/pdf/1911.08553#page=22"
+      ]
+    }
+  ]
+}

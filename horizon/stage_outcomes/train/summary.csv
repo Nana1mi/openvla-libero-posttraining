@@ -1,0 +1,4 @@
+task,arm,n,never_in,outside_at_end,inside_open,ok,any_differs,start_in,empty_event,lost_once,reached
+-1,train,32,10,0,7,15,1,0,1,2,22
+0,train,16,3,0,5,8,1,0,1,1,13
+1,train,16,7,0,2,7,0,0,0,1,9

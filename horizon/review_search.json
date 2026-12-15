@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-14",
+ "engine": "web search, targeted domains and general web",
+ "results": [
+  {
+   "id": "A0",
+   "query": "site:arxiv.org Negative-only RL LLM correct tokens errors incomplete verifier false negatives partial credit process supervision 2025 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2505.14625",
+    "https://arxiv.org/abs/2510.00915",
+    "https://arxiv.org/abs/2611.17287",
+    "https://arxiv.org/abs/2605.28561",
+    "https://arxiv.org/pdf/2506.16586#page=9",
+    "https://arxiv.org/pdf/2512.00215#page=16",
+    "https://arxiv.org/pdf/2605.17914#page=24",
+    "https://arxiv.org/pdf/2608.26193#page=10",
+    "https://arxiv.org/pdf/2506.16440#page=22",
+    "https://arxiv.org/pdf/2512.00215#page=1"
+   ]
+  },
+  {
+   "id": "A1",
+   "query": "site:arxiv.org VLA reinforcement learning action credit recovery failed robot manipulation counterfactual branching simulator action values 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2608.14822",
+    "https://arxiv.org/abs/2609.31048",
+    "https://arxiv.org/abs/2610.30097",
+    "https://arxiv.org/abs/2607.27782",
+    "https://arxiv.org/pdf/2506.17639#page=1",
+    "https://arxiv.org/pdf/2609.17714#page=7",
+    "https://arxiv.org/pdf/2506.17639#page=4",
+    "https://arxiv.org/pdf/2506.17639#page=3",
+    "https://arxiv.org/pdf/2506.17639#page=2",
+    "https://arxiv.org/pdf/2506.17639#page=8"
+   ]
+  },
+  {
+   "id": "B0",
+   "query": "site:arxiv.org robot manipulation VLA instruction changes mid execution dynamic instructions intervention benchmark cancel task instruction revision 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2611.34538",
+    "https://arxiv.org/abs/2611.30555",
+    "https://arxiv.org/abs/2610.41609",
+    "https://arxiv.org/abs/2506.03574",
+    "https://arxiv.org/pdf/2608.07895#page=4",
+    "https://arxiv.org/pdf/2508.05342#page=5",
+    "https://arxiv.org/pdf/2603.25044#page=3",
+    "https://arxiv.org/pdf/2608.08273#page=1",
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2506.08296#page=11"
+   ]
+  },
+  {
+   "id": "B1",
+   "query": "site:aclanthology.org multi-turn agent goal changes interactive changing user intents instruction updates revision reinforcement learning benchmark 2025 2026",
+   "records": 16,
+   "urls": [
+    "https://aclanthology.org/2026.findings-emnlp.825/",
+    "https://aclanthology.org/2026.findings-emnlp.698/",
+    "https://aclanthology.org/2026.acl-long.433/",
+    "https://aclanthology.org/2026.findings-emnlp.1428/",
+    "https://aclanthology.org/2026.findings-acl.313/",
+    "https://aclanthology.org/2026.findings-eacl.105.pdf#page=1",
+    "https://aclanthology.org/2026.tacl-1.38/",
+    "https://aclanthology.org/2026.acl-long.2037.pdf#page=6",
+    "https://aclanthology.org/2026.findings-acl.313.pdf#page=1",
+    "https://aclanthology.org/2026.acl-long.1962.pdf#page=1",
+    "https://aclanthology.org/2026.findings-acl.190/",
+    "https://aclanthology.org/2026.acl-srw.82/",
+    "https://aclanthology.org/volumes/2026.lmplayschool-1/",
+    "https://aclanthology.org/volumes/2026.findings-eacl/",
+    "https://aclanthology.org/people/xianpei-han/",
+    "https://aclanthology.org/people/cheng-qian/"
+   ]
+  },
+  {
+   "id": "C0",
+   "query": "site:arxiv.org language robot manipulation VLA temporal constraints ordering maintaining constraints history tasks benchmark safety LIBERO 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2608.26821",
+    "https://arxiv.org/abs/2606.00773",
+    "https://arxiv.org/abs/2611.16589",
+    "https://arxiv.org/abs/2606.23686",
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2508.05342#page=1",
+    "https://arxiv.org/pdf/2608.07895#page=4",
+    "https://arxiv.org/pdf/2508.05342#page=5",
+    "https://arxiv.org/pdf/2608.07895#page=1",
+    "https://arxiv.org/pdf/2606.26183#page=4"
+   ]
+  },
+  {
+   "id": "C1",
+   "query": "site:aclanthology.org instruction following compositional constraints reinforcement learning verifiable multiple instruction constraints 2025 2026",
+   "records": 18,
+   "urls": [
+    "https://aclanthology.org/2026.findings-emnlp.1281/",
+    "https://aclanthology.org/2026.acl-long.217/",
+    "https://aclanthology.org/2026.findings-emnlp.1240/",
+    "https://aclanthology.org/2026.emnlp-main.1037/",
+    "https://aclanthology.org/2026.acl-long.1982/",
+    "https://aclanthology.org/2026.findings-acl.99/",
+    "https://aclanthology.org/2026.findings-acl.99.pdf#page=1",
+    "https://aclanthology.org/volumes/2026.findings-acl/",
+    "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1542.pdf#page=1",
+    "https://aclanthology.org/2026.acl-long.1878.pdf#page=1",
+    "https://aclanthology.org/events/findings-2026/",
+    "https://aclanthology.org/2026.findings-acl.1960/",
+    "https://aclanthology.org/2025.emnlp-main.1542/",
+    "https://aclanthology.org/2026.acl-long.1147/",
+    "https://aclanthology.org/people/jian-hong/",
+    "https://aclanthology.org/2026.acl-long.36.pdf#page=1",
+    "https://aclanthology.org/2026.acl-long.1204.pdf#page=1",
+    "https://aclanthology.org/2026.acl-long.217.pdf#page=1"
+   ]
+  },
+  {
+   "id": "D0",
+   "query": "site:arxiv.org One shot RLVR privileged self practice LLM policy support exploration few-shot reinforcement data selection",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2605.28631",
+    "https://arxiv.org/abs/2504.20571",
+    "https://arxiv.org/abs/2602.00815",
+    "https://arxiv.org/abs/2609.29051",
+    "https://arxiv.org/pdf/2408.01072#page=1",
+    "https://arxiv.org/pdf/2408.01072#page=21",
+    "https://arxiv.org/pdf/2304.13712#page=6",
+    "https://arxiv.org/pdf/2602.03433#page=6",
+    "https://arxiv.org/pdf/2408.01072#page=10",
+    "https://arxiv.org/pdf/2503.22732#page=28"
+   ]
+  },
+  {
+   "id": "D1",
+   "query": "site:arxiv.org VLA reinforcement learning exploration few shot demonstration policy support initial states reset curriculum manipulation 2026",
+   "records": 9,
+   "urls": [
+    "https://arxiv.org/abs/2604.13733",
+    "https://arxiv.org/abs/2609.21650",
+    "https://arxiv.org/abs/2505.18719",
+    "https://arxiv.org/abs/2607.12931",
+    "https://arxiv.org/pdf/2609.13234#page=8",
+    "https://arxiv.org/pdf/2204.02041#page=1",
+    "https://arxiv.org/pdf/2608.08273#page=16",
+    "https://arxiv.org/pdf/2506.17639#page=4",
+    "https://arxiv.org/pdf/2508.05342#page=5"
+   ]
+  },
+  {
+   "id": "E0",
+   "query": "site:arxiv.org robot world model vision language action policy ranking simulator evaluation counterfactual action evaluation benchmark real world 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2609.29669",
+    "https://arxiv.org/abs/2607.01060",
+    "https://arxiv.org/abs/2506.00613",
+    "https://arxiv.org/abs/2607.29302",
+    "https://arxiv.org/pdf/2608.07895#page=4",
+    "https://arxiv.org/pdf/2609.17714#page=6",
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2608.07895#page=5",
+    "https://arxiv.org/pdf/2608.08273#page=1",
+    "https://arxiv.org/pdf/2609.17714#page=2"
+   ]
+  },
+  {
+   "id": "E1",
+   "query": "site:arxiv.org world action model robot manipulation post training policy improvement video model rollout VLA imagined RL value 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2602.13977",
+    "https://arxiv.org/abs/2602.12063",
+    "https://arxiv.org/abs/2609.03681",
+    "https://arxiv.org/abs/2602.06508",
+    "https://arxiv.org/pdf/2506.17639#page=6",
+    "https://arxiv.org/pdf/2508.05342#page=5",
+    "https://arxiv.org/pdf/2509.17057#page=1",
+    "https://arxiv.org/pdf/2506.17639#page=1",
+    "https://arxiv.org/pdf/2608.04042#page=3",
+    "https://arxiv.org/pdf/2508.05342#page=1"
+   ]
+  },
+  {
+   "id": "V0",
+   "query": "site:arxiv.org VLM reasoning reinforcement learning grounding visual evidence counterfactual minimal pair 2025 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2606.16122",
+    "https://arxiv.org/abs/2608.08021",
+    "https://arxiv.org/abs/2603.14117",
+    "https://arxiv.org/abs/2609.18581",
+    "https://arxiv.org/pdf/2506.09557#page=1",
+    "https://arxiv.org/pdf/2509.17380#page=1",
+    "https://arxiv.org/pdf/2509.17380#page=2",
+    "https://arxiv.org/pdf/2608.26193#page=1",
+    "https://arxiv.org/pdf/2505.12099#page=2",
+    "https://arxiv.org/pdf/2505.12099#page=1"
+   ]
+  },
+  {
+   "id": "V1",
+   "query": "site:arxiv.org VLA language constraints temporal logic robot manipulation correction instruction memory history same observation tasks 2025 2026",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/abs/2608.04765",
+    "https://arxiv.org/abs/2607.07608",
+    "https://arxiv.org/abs/2609.16864",
+    "https://arxiv.org/abs/2606.09827",
+    "https://arxiv.org/pdf/2608.07895#page=1",
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2505.12410#page=1",
+    "https://arxiv.org/pdf/2508.05342#page=8",
+    "https://arxiv.org/pdf/2508.05342#page=1",
+    "https://arxiv.org/pdf/2506.08296#page=5"
+   ]
+  },
+  {
+   "id": "O0",
+   "query": "site:arxiv.org vision language action \"order\" \"subtask order\" instruction order compositional LIBERO order switching temporal execution order before after dataset rearrange",
+   "records": 0,
+   "urls": []
+  },
+  {
+   "id": "O1",
+   "query": "site:arxiv.org robotic manipulation VLA \"execution order\" order of mention temporal connectives before after following instruction sequences LIBERO benchmark language 2026",
+   "records": 5,
+   "urls": [
+    "https://arxiv.org/pdf/2601.07052#page=1",
+    "https://arxiv.org/pdf/2110.11162#page=6",
+    "https://arxiv.org/pdf/2510.06357#page=2",
+    "https://arxiv.org/pdf/2212.09515#page=5",
+    "https://arxiv.org/pdf/1404.0847#page=8"
+   ]
+  },
+  {
+   "id": "O2",
+   "query": "site:arxiv.org VLA reinforcement learning temporal logic subgoal sequence interventions order compositional robotic policy LIBERO automata counterfactual constraint relabel",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/pdf/2508.05342#page=5",
+    "https://arxiv.org/abs/2609.15005",
+    "https://arxiv.org/pdf/2508.05342#page=1",
+    "https://arxiv.org/abs/2101.10284",
+    "https://arxiv.org/pdf/2607.18731#page=1",
+    "https://arxiv.org/pdf/2110.11162#page=6",
+    "https://arxiv.org/pdf/2001.04669#page=1",
+    "https://arxiv.org/pdf/2208.08731#page=4",
+    "https://arxiv.org/abs/2001.04669",
+    "https://arxiv.org/abs/1909.05304"
+   ]
+  },
+  {
+   "id": "O3",
+   "query": "site:arxiv.org 2024 robot language manipulation temporal logical constraints instruction following order before after language manipulation temporally extended RL",
+   "records": 10,
+   "urls": [
+    "https://arxiv.org/pdf/2609.17714#page=1",
+    "https://arxiv.org/pdf/2606.03047#page=8",
+    "https://arxiv.org/pdf/2509.17057#page=10",
+    "https://arxiv.org/abs/2401.04181",
+    "https://arxiv.org/pdf/2508.05342#page=5",
+    "https://arxiv.org/pdf/2601.23087#page=3",
+    "https://arxiv.org/pdf/2503.02924#page=1",
+    "https://arxiv.org/abs/1612.03471",
+    "https://arxiv.org/abs/2209.04899",
+    "https://arxiv.org/abs/2005.07648"
+   ]
+  },
+  {
+   "id": "O4",
+   "query": "site:openreview.net action temporal constraints instruction order tasks robot VLA order ambiguity before after",
+   "records": 18,
+   "urls": [
+    "https://openreview.net/pdf?id=dT45OMevL5#page=5",
+    "https://openreview.net/pdf?id=FHcgo1BSHa#page=18",
+    "https://openreview.net/pdf?id=vEL31CS2Wi#page=19",
+    "https://openreview.net/pdf?id=S70MgnIA0v#page=4",
+    "https://openreview.net/pdf/2f3db6f51a04bd4df16898d4c5f37d4ccfce847a.pdf#page=18",
+    "https://openreview.net/references/pdf?id=w-90Gn3Bxl#page=3",
+    "https://openreview.net/forum?id=J9I5EQyL1h",
+    "https://openreview.net/forum?id=hm2EcwFm2Q",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~brian_ichter1",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Chayan_Sarkar1",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Changyin_Sun1",
+    "https://openreview.net/forum?id=LnJ2EGKTXh",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Jinyu_Gu3",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Zhongyuan_Wang5",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Masashi_Hamaya1",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Seon_Joo_Kim2",
+    "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Jianxiong_Li1",
+    "https://openreview.net/profile?id=~Jianxiong_Li1"
+   ]
+  },
+  {
+   "id": "O5",
+   "query": "site:arxiv.org world action model WAM post-training policy optimization reinforcement learning video action robot rollout value 2026",
+   "records": 9,
+   "urls": [
+    "https://arxiv.org/abs/2610.04913",
+    "https://arxiv.org/abs/2612.02020",
+    "https://arxiv.org/abs/2610.03391",
+    "https://arxiv.org/abs/2608.22364",
+    "https://arxiv.org/pdf/2506.17639#page=6",
+    "https://arxiv.org/pdf/2606.30893#page=8",
+    "https://arxiv.org/pdf/2606.30893#page=7",
+    "https://arxiv.org/pdf/2506.15700#page=1",
+    "https://arxiv.org/pdf/2609.13234#page=20"
+   ]
+  },
+  {
+   "id": "X0",
+   "query": "\"subtask order\" vision language action models order LIBERO VLA instruction following manipulation benchmark instruction order bias task order manipulations",
+   "records": 18,
+   "urls": [
+    "https://borowiecki.dev/pdf/2612.14599#page=13",
+    "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA1LjI3Mjg0djM",
+    "https://tingdeliu.github.io/en/VLA-Survey/",
+    "https://garylee1210.github.io/en/VLA-Papers/",
+    "https://www.mdpi.com/2218-6581/15/8/160",
+    "https://borowiecki.dev/pdf/2610.18352#page=6",
+    "https://borowiecki.dev/pdf/2610.18352#page=1",
+    "https://www.mdpi.com/2504-446X/10/6/412",
+    "https://zga-arxiv.unionpdf.com/pdf/2612.11964#page=5",
+    "https://huggingface.co/papers?q=Instruction-Subtask-Action+levels",
+    "https://borowiecki.dev/pdf/2612.14599#page=20",
+    "https://arxiv.cnoctave.top/pdf/2611.02660#page=22",
+    "https://www.mdpi.com/2076-3417/16/16/8050",
+    "https://papervantage.com/papers/W7212284368",
+    "https://www.alphaxiv.org/abs/2601.04052v2",
+    "https://www.paperpeel.com/paper/2610.28431",
+    "https://www.mdpi.com/1424-8220/26/17/5595",
+    "https://bytez.com/docs/arxiv/2610.28431/paper"
+   ]
+  },
+  {
+   "id": "X1",
+   "query": "\"execution order\" \"VLA\" robots temporal instruction ordering tasks language following LIBERO \"order\" instruction benchmark sequential",
+   "records": 18,
+   "urls": [
+    "https://yy-gx.github.io/LiLo-VLA/static/pdfs/appendix.pdf#page=1",
+    "https://github.com/xlang-ai/FineVLA/blob/main/FineVLA-Policy/README.md",
+    "https://borowiecki.dev/pdf/2609.32698#page=14",
+    "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1905578/full",
+    "https://yy-gx.github.io/LiLo-VLA/static/pdfs/main.pdf#page=8",
+    "https://openreview.net/pdf/5922001487467a2df3ddd88a77cd583ca6d9d2e4.pdf#page=9",
+    "https://arxiv.cnoctave.top/pdf/2611.03850#page=25",
+    "https://borowiecki.dev/pdf/2612.09961#page=1",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13489843/",
+    "https://www.researchgate.net/publication/401229234_LiLo-VLA_Compositional_Long-Horizon_Manipulation_via_Linked_Object-Centric_Policies",
+    "https://bytez.com/docs/arxiv/2610.28431/paper",
+    "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvc2VhcmNoL2NzP3NlYXJjaHR5cGU9YXV0aG9yJnF1ZXJ5PUxpYW5nJTJDK0M",
+    "https://huggingface.co/papers?q=execution+state",
+    "https://pith.science/paper/2608.26821",
+    "https://www.mdpi.com/2673-2688/7/10/395",
+    "https://huggingface.co/papers?q=instruction+execution",
+    "https://huggingface.co/papers?q=temporal+reordering",
+    "https://hub.valency.io/works/W_jz85v7df"
+   ]
+  },
+  {
+   "id": "X2",
+   "query": "\"order\" \"subtasks\" language grounding evaluation temporal compositional control robot LIBERO-Bench before after reversed order following VLA programmatic 2026",
+   "records": 18,
+   "urls": [
+    "https://borowiecki.dev/pdf/2602.18224#page=21",
+    "https://borowiecki.dev/pdf/2610.18352#page=1",
+    "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/e9eb24f9-2910-44b4-bf38-65936d29fd64/content#page=2",
+    "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA5LjA1MTc4djQ",
+    "https://zga-arxiv.unionpdf.com/pdf/2602.18224#page=21",
+    "https://borowiecki.dev/pdf/2611.37109#page=1",
+    "https://openreview.net/pdf?id=j78YPxJ3ki#page=1",
+    "https://link.springer.com/article/10.1007/s44336-026-00048-x",
+    "https://huggingface.co/papers?q=step-by-step+instructions",
+    "https://pith.science/paper/2611.34352",
+    "https://huggingface.co/papers?q=execution+state",
+    "https://www.paperpeel.com/paper/2610.08183",
+    "https://garylee1210.github.io/en/VLA-Papers/",
+    "https://huggingface.co/datasets/binhpham/naive-bench-subtasks/blob/main/README.md?code=true",
+    "https://www.researchgate.net/publication/403606439_Demonstration-Guided_Curriculum_Construction_for_Sample-Efficient_VLA_Adaptation_in_Long-Horizon_Manipulation",
+    "https://huggingface.co/papers?q=Instruction-Subtask-Action+levels",
+    "https://wikillm.com/concepts/vision-language-action-model",
+    "https://searcharxiv.com/authors/Peiwen%20Lin"
+   ]
+  },
+  {
+   "id": "X3",
+   "query": "2024 language model temporal logic manipulation robot lang2ltl 2024 LTL robot manipulation temporal task planning CoRL",
+   "records": 27,
+   "urls": [
+    "https://spatiotemporal-ground.github.io/",
+    "https://lang2ltl.github.io/",
+    "https://xplorestaging.ieee.org/document/10802696",
+    "https://ieeexplore.ieee.org/document/10802696",
+    "https://davidpaulius.github.io/papers/IROS24_spatiotemp/",
+    "https://arxiv.org/abs/2408.08188",
+    "https://lang2ltl.github.io/static/papers/Lang2LTL_CoRL23.pdf#page=2",
+    "https://lang2ltl.github.io/static/papers/Lang2LTL_CoRL23.pdf#page=1",
+    "https://semrob.github.io/docs/rss_semrob2024_cr_paper23.pdf#page=1",
+    "https://par.nsf.gov/servlets/purl/10507111#page=1",
+    "https://spatiotemporal-ground.github.io/static/papers/Spatiotemporal_IROS24.pdf#page=1",
+    "https://jasonxyliu.github.io/paper/lang2ltl-2_iros24.pdf#page=6",
+    "https://jasonxyliu.github.io/LTL-Transfer/",
+    "https://proceedings.mlr.press/v229/liu23d.html",
+    "https://documentation.eurekamag.com/research/100/022/100022117.php",
+    "https://icontrol.ri.cmu.edu/research/hierarchical_specifications.html",
+    "https://huggingface.co/papers/2408.08188",
+    "https://arxiv.org/abs/2409.19471",
+    "https://www.sciencedirect.com/science/article/pii/S0921889024000290",
+    "https://leap-workshop.github.io/leap2024.html",
+    "https://arxiv.org/abs/2410.17188",
+    "https://arxiv.org/abs/2405.04235",
+    "https://www.youtube.com/watch?v=FlmcquU_aeQ",
+    "https://www.youtube.com/watch?v=pmXw1vQuMcY",
+    "https://en.wikipedia.org/wiki/Vision%E2%80%93language%E2%80%93action_model",
+    "https://www.livescience.com/technology/robotics/new-ai-technique-helps-robots-complete-tasks-twice-as-fast-by-letting-them-think-ahead",
+    "https://www.lemonde.fr/en/science/article/2025/02/09/how-far-will-artificial-intelligence-go_6737951_10.html"
+   ]
+  },
+  {
+   "id": "X4",
+   "query": "2024 robot learning language table play data compositional policy learning chaining language instructions robot reinforcement learning SayCan RT-H Octo",
+   "records": 20,
+   "urls": [
+    "https://roboticsproceedings.org/rss20/p049.pdf#page=1",
+    "https://www.research.google/blog/talking-to-robots-in-real-time/",
+    "https://roboticsproceedings.org/rss20/p090.pdf#page=1",
+    "https://say-can.github.io/assets/palm_saycan.pdf#page=5",
+    "https://say-can.github.io/assets/palm_saycan.pdf#page=4",
+    "https://www.ijcai.org/proceedings/2024/0885.pdf#page=4",
+    "https://arxiv.org/abs/2405.12213",
+    "https://arxiv.org/abs/2403.01823",
+    "https://www.alphaxiv.org/en/abs/2403.01823",
+    "https://csc2626.github.io/2026F_website/lecs/w12/lec12.html",
+    "https://www.scribd.com/document/916900079/Octo-An-Open-Source-Generalist-Robot-Policy",
+    "https://tantansir.github.io/llm-for-robot-control/",
+    "https://docsaid.org/en/blog/papers/robot-learning/saycan",
+    "https://aimersociety.com/towards-helpful-robots-grounding-language-in-robotic-affordances/",
+    "https://lovespark.love/papers/guides/saycan.html",
+    "https://pith.science/paper/2403.01823",
+    "https://www.academia.edu/108577312/Do_As_I_Can_Not_As_I_Say_Grounding_Language_in_Robotic_Affordances",
+    "https://github.com/DaojiePENG/Awesome-Vision-Language-Robotics-with-Code-and-Datasets/blob/main/README.md",
+    "https://link.springer.com/article/10.1007/s10514-023-10129-1",
+    "https://en.wikipedia.org/wiki/Vision%E2%80%93language%E2%80%93action_model"
+   ]
+  },
+  {
+   "id": "X5",
+   "query": "2024 LLM process reward credit assignment math prover verifier advantage process reward models reinforcement learning",
+   "records": 24,
+   "urls": [
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/98711dea460bdefe0e651ca23ec98ba2-Abstract-Conference.html",
+    "https://arxiv.org/abs/2410.08146",
+    "https://openreview.net/notes/edits/attachment?id=OdB3P9goTq&name=pdf#page=1",
+    "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/1b/14/1b14865b38c3a77f38827045f67297bec1ffe03183cda2559d66c6d31b5a4b1d.pdf#page=1",
+    "https://openreview.net/pdf/322af92433ae211e52852364251eefb3bbd7078f.pdf#page=1",
+    "https://cdn.jsdelivr.net/gh/LuYF-Lemon-love/paper-is-all-you-need/papers/00039-Automated-Process-Supervision.pdf#page=1",
+    "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/5c/21/5c216bba85f045e9cf9883b750b313534b9f4f03ea4f321bb3d6545efe99454d.pdf#page=16",
+    "https://mseyfi.github.io/llm-vlm/posttraining/reward-models-deeper-outcome-rewards-process-rewards.html",
+    "https://huggingface.co/papers/2410.08146",
+    "https://aclanthology.org/2026.acl-long.163.pdf#page=1",
+    "https://vpn.luca-server.com/px/aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI0MTAuMDgxNDY",
+    "https://huggingface.co/datasets/rl-llm-wiki/knowledge-base/blob/refs%2Fpr%2F707/topics/verifiable-rewards-and-reasoning/rl-for-math-and-code.md?code=true",
+    "https://arxiv.org/abs/2504.15275",
+    "https://arxiv.science/abs/2410.08146",
+    "https://arxiv.org/abs/2508.02298",
+    "https://huggingface.co/datasets/rl-llm-wiki/knowledge-base/blob/main/topics/reward-modeling/process-vs-outcome-rewards/process-verifiers.md",
+    "https://lacuna.tiptreesystems.com/work/rewarding-progress-scaling-automated-process-verifiers/version/art_235fb365ea726e18c9236bdd90d7d82b",
+    "https://www.youtube.com/watch?v=bPaYQ3W31dI",
+    "https://www.youtube.com/watch?v=zpBZkgHBqAE",
+    "https://www.lemonde.fr/en/science/article/2025/02/09/how-far-will-artificial-intelligence-go_6737951_10.html",
+    "https://www.techradar.com/pro/scaling-smart-how-llm-developers-are-solving-multi-agent-orchestration-bottlenecks",
+    "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive",
+    "https://www.itpro.com/technology/artificial-intelligence/podcast-transcript-are-reasoning-models-fundamentally-flawed",
+    "https://www.techradar.com/pro/why-serious-ai-builders-are-skipping-third-party-evals"
+   ]
+  },
+  {
+   "id": "Y0",
+   "query": "FineVLA instruction arxiv xlang FineVLA order sequence robot | robot motion instruction 'order' counterfactual sequencing temporal LIBERO RoboInF instruction following RoboCerebra long horizon language ordering sequential tasks",
+   "records": 20,
+   "urls": [
+    "https://arxiv.org/abs/2605.27284",
+    "https://finevla.xlang.ai/",
+    "https://github.com/xlang-ai/FineVLA/blob/main/README.md",
+    "https://kaipengfang.github.io/r2-wam/resources/pdf/r2wam.pdf#page=21",
+    "https://ithub.global.ssl.fastly.net/xlang-ai/FineVLA/blob/main/FineVLA-Policy/README.md",
+    "https://www.researchgate.net/publication/405317607_FineVLA_Fine-Grained_Instruction_Alignment_for_Steerable_Vision-Language-Action_Policies",
+    "https://github.mosekj.com/xlang-ai/FineVLA/blob/main/FineVLA-Tool",
+    "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA1LjI3Mjg0djM",
+    "https://borowiecki.dev/pdf/2611.30555#page=2",
+    "https://jalammar.github.io/neurips_2026/p/154540/",
+    "https://openenvision.org/WorldFoundry/docs/evaluation/benchmark-hub/robocerebra",
+    "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9naXRodWIuY29tL3hsYW5nLWFpL0ZpbmVWTEE",
+    "https://www.paperpeel.com/paper/2610.18038",
+    "https://borowiecki.dev/pdf/2605.00438#page=1",
+    "https://yy-gx.github.io/LiLo-VLA/",
+    "https://github.com/csgeekhuang/FineVLA/blob/main/index.html",
+    "https://sex8x8.com/__proxy/arxiv.org/pdf/2610.28431#page=21",
+    "https://colalab.net/media/paper/2506.06677v1-2.pdf#page=17",
+    "https://arxiv.cnoctave.top/pdf/2612.15873#page=2",
+    "https://arxiv.org/abs/2605.00438"
+   ]
+  }
+ ]
+}

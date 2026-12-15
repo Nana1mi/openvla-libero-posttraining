@@ -1,0 +1,97 @@
+task,seed,arm,method,goal,text
+2,120300,base_B,base,B,put the yellow and white mug on the right plate
+2,120301,base_B,base,B,put the yellow and white mug on the right plate
+2,120302,base_B,base,B,put the yellow and white mug on the right plate
+2,120303,base_B,base,B,put the yellow and white mug on the right plate
+2,120304,base_B,base,B,put the yellow and white mug on the right plate
+2,120305,base_B,base,B,put the yellow and white mug on the right plate
+2,120306,base_B,base,B,put the yellow and white mug on the right plate
+2,120307,base_B,base,B,put the yellow and white mug on the right plate
+2,120300,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120301,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120302,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120303,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120304,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120305,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120306,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120307,plate_B,plate,B,put the yellow and white mug on the right plate
+2,120300,home_B,home,B,put the yellow and white mug on the right plate
+2,120301,home_B,home,B,put the yellow and white mug on the right plate
+2,120302,home_B,home,B,put the yellow and white mug on the right plate
+2,120303,home_B,home,B,put the yellow and white mug on the right plate
+2,120304,home_B,home,B,put the yellow and white mug on the right plate
+2,120305,home_B,home,B,put the yellow and white mug on the right plate
+2,120306,home_B,home,B,put the yellow and white mug on the right plate
+2,120307,home_B,home,B,put the yellow and white mug on the right plate
+2,120300,base_A,base,A,put the white mug on the left plate
+2,120301,base_A,base,A,put the white mug on the left plate
+2,120302,base_A,base,A,put the white mug on the left plate
+2,120303,base_A,base,A,put the white mug on the left plate
+2,120304,base_A,base,A,put the white mug on the left plate
+2,120305,base_A,base,A,put the white mug on the left plate
+2,120306,base_A,base,A,put the white mug on the left plate
+2,120307,base_A,base,A,put the white mug on the left plate
+2,120300,plate_A,plate,A,put the white mug on the left plate
+2,120301,plate_A,plate,A,put the white mug on the left plate
+2,120302,plate_A,plate,A,put the white mug on the left plate
+2,120303,plate_A,plate,A,put the white mug on the left plate
+2,120304,plate_A,plate,A,put the white mug on the left plate
+2,120305,plate_A,plate,A,put the white mug on the left plate
+2,120306,plate_A,plate,A,put the white mug on the left plate
+2,120307,plate_A,plate,A,put the white mug on the left plate
+2,120300,home_A,home,A,put the white mug on the left plate
+2,120301,home_A,home,A,put the white mug on the left plate
+2,120302,home_A,home,A,put the white mug on the left plate
+2,120303,home_A,home,A,put the white mug on the left plate
+2,120304,home_A,home,A,put the white mug on the left plate
+2,120305,home_A,home,A,put the white mug on the left plate
+2,120306,home_A,home,A,put the white mug on the left plate
+2,120307,home_A,home,A,put the white mug on the left plate
+3,120400,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120401,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120402,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120403,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120404,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120405,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120406,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120407,base_B,base,B,put the chocolate pudding to the right of the plate
+3,120400,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120401,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120402,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120403,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120404,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120405,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120406,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120407,plate_B,plate,B,put the chocolate pudding to the right of the plate
+3,120400,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120401,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120402,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120403,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120404,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120405,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120406,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120407,home_B,home,B,put the chocolate pudding to the right of the plate
+3,120400,base_A,base,A,put the white mug on the plate
+3,120401,base_A,base,A,put the white mug on the plate
+3,120402,base_A,base,A,put the white mug on the plate
+3,120403,base_A,base,A,put the white mug on the plate
+3,120404,base_A,base,A,put the white mug on the plate
+3,120405,base_A,base,A,put the white mug on the plate
+3,120406,base_A,base,A,put the white mug on the plate
+3,120407,base_A,base,A,put the white mug on the plate
+3,120400,plate_A,plate,A,put the white mug on the plate
+3,120401,plate_A,plate,A,put the white mug on the plate
+3,120402,plate_A,plate,A,put the white mug on the plate
+3,120403,plate_A,plate,A,put the white mug on the plate
+3,120404,plate_A,plate,A,put the white mug on the plate
+3,120405,plate_A,plate,A,put the white mug on the plate
+3,120406,plate_A,plate,A,put the white mug on the plate
+3,120407,plate_A,plate,A,put the white mug on the plate
+3,120400,home_A,home,A,put the white mug on the plate
+3,120401,home_A,home,A,put the white mug on the plate
+3,120402,home_A,home,A,put the white mug on the plate
+3,120403,home_A,home,A,put the white mug on the plate
+3,120404,home_A,home,A,put the white mug on the plate
+3,120405,home_A,home,A,put the white mug on the plate
+3,120406,home_A,home,A,put the white mug on the plate
+3,120407,home_A,home,A,put the white mug on the plate

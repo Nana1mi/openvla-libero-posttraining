@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "queries": [
+    "\"temporal constraints\" \"hindsight\" trajectory relabeling safety language manipulation action policy VLA 2026",
+    "robot manipulation VLA negative constraints \"without\" forbidden contact preserving constraints training recovery 2026 language manipulation",
+    "vision language action compositional temporal constraints sequential order contact robot forbidden behavior instruction adherence benchmark 2026",
+    "NegaBench negation VLA adaptation language action manipulation negative instruction following benchmark robot arxiv"
+  ],
+  "selected_methods": [
+    {
+      "url": "https://arxiv.org/html/2612.01192",
+      "focus": "permission conditions, neutral mention, early selection"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.00773",
+      "focus": "safety and success metrics, severity"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.22990",
+      "focus": "controlled ambiguity and compositional pick and place"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.18580",
+      "focus": "persistent invariance and ordered goals, planning"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.13040",
+      "focus": "T2 contact QA and label construction"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.11952",
+      "focus": "§3 negated supervision, relational triples and NTL"
+    }
+  ]
+}

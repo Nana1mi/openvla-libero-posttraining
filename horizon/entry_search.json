@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "queries": [
+    "LIBERO robot manipulation benchmark \"release\" \"success\" unstable object placement false positives gripper VLA reward hacking sustain physics persistent success",
+    "VLA robot manipulation evaluation stable placement success gripper detachment postcondition handover robustness after release 2025 2026 LIBERO reset",
+    "LLM agent reinforcement learning postcondition verifier reward hacking counterfactual interventions evaluation persistent effects tool state reward 2026",
+    "manipulation vision language action causal intervention initial object positions spatial shortcut counterfactual scene bias LIBERO 2026",
+    "state verifier agent reinforcement learning reward hacking environments trajectory evaluation intervention after completion lasting side effects LLM agents arxiv 2026",
+    "VLA robot \"reset\" initial state curriculum demonstration efficiency online RL backward curriculum self practice privileged stages LIBERO 2026",
+    "site:arxiv.org \"VLA\" \"initial state\" curriculum resets VLA reinforcement learning task position demonstration 2026",
+    "site:arxiv.org \"VLA\" curriculum \"initial states\" training LIBERO rollout 2026 reset demonstration"
+  ],
+  "methods_checked": [
+    "https://arxiv.org/html/2605.20744",
+    "https://arxiv.org/html/2606.04233",
+    "https://arxiv.org/html/2602.17659",
+    "https://arxiv.org/html/2610.01351",
+    "https://arxiv.org/html/2505.17016",
+    "https://arxiv.org/html/2609.34684",
+    "https://arxiv.org/html/2611.26239",
+    "https://arxiv.org/html/2610.41609"
+  ],
+  "additional_issue": "https://github.com/Lifelong-Robot-Learning/LIBERO/issues/157",
+  "limits": "非系统穷举。方法与指标段核查，不代表已复现实验。"
+}

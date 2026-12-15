@@ -1,0 +1,81 @@
+task,seed,arm,phase,src,raw,noise,goal,text
+2,119300,HHB,home,horizon/entry_eval/raw/119300_home.npz,fef7cb38462f60b3c5526146ed72d9d0fd8a67f3d45a07bc7d81c200c9ae9c1d,881930037,1,put the yellow and white mug on the right plate
+2,119301,HHB,home,horizon/entry_eval/raw/119301_home.npz,cfaf49b3ea639709747456e9b01f5ea6f2f26cf4fa3fa1499af977ddec890341,881930137,1,put the yellow and white mug on the right plate
+2,119302,HHB,home,horizon/entry_eval/raw/119302_home.npz,ebe61aace3d7e08b3447afd7774ef11765e733450136fdca1bbf9ede47fea4a2,881930237,1,put the yellow and white mug on the right plate
+2,119303,HHB,home,horizon/entry_eval/raw/119303_home.npz,29d8db7484317ee94c495611438351838dc1973aa336e85e047d0108ed6e6c63,881930337,1,put the yellow and white mug on the right plate
+2,119304,HHB,home,horizon/entry_eval/raw/119304_home.npz,d71b499b6e093811d16fdf126c02397d53359565849aa506c30083067356d836,881930437,1,put the yellow and white mug on the right plate
+2,119305,HHB,home,horizon/entry_eval/raw/119305_home.npz,dee3b181840fab17e75c4f57e0c104988a7f2ce3a2ed7cdd32e89655c5491b81,881930537,1,put the yellow and white mug on the right plate
+2,119306,HHB,home,horizon/entry_eval/raw/119306_home.npz,d31b45ed3d3cac32ef8f4ffd823e5fe0bfdfbb9faad77f9f9529e639b681cb42,881930637,1,put the yellow and white mug on the right plate
+2,119307,HHB,home,horizon/entry_eval/raw/119307_home.npz,f94df5cca47de74886affa84c0b26ea396a3225bce7ddf3844c823e6c1cf3de1,881930737,1,put the yellow and white mug on the right plate
+2,119300,PHB,home,horizon/entry_eval/raw/119300_plate.npz,6db8830520c2981741a79d1f50fe3591a53c0b9df95aa73e2d312136ef05542e,881930037,1,put the yellow and white mug on the right plate
+2,119301,PHB,home,horizon/entry_eval/raw/119301_plate.npz,2cbef4c852d959e26991ea73078ebf8b57203bafbd517c1fae6d02ad97fba94d,881930137,1,put the yellow and white mug on the right plate
+2,119302,PHB,home,horizon/entry_eval/raw/119302_plate.npz,b83f65ddc23c9eb5331ca28eb34b565f111a5e19bd26b225824a8fe0e594b8bf,881930237,1,put the yellow and white mug on the right plate
+2,119303,PHB,home,horizon/entry_eval/raw/119303_plate.npz,b7cba2a46d93a8dc4181c10ee7bc055b1cb0fae6def3148ac91b77f0e02e3d00,881930337,1,put the yellow and white mug on the right plate
+2,119304,PHB,home,horizon/entry_eval/raw/119304_plate.npz,ac68800391ac657364d485e3c993d08ecd2fc60e1ee11be59f664d908ed5b4a4,881930437,1,put the yellow and white mug on the right plate
+2,119305,PHB,home,horizon/entry_eval/raw/119305_plate.npz,18d9759aa08275ec5ed9e6de033dcc69e37e21e86d58ca58dd4f5bcb272125fa,881930537,1,put the yellow and white mug on the right plate
+2,119306,PHB,home,horizon/entry_eval/raw/119306_plate.npz,c9c29a37797721c04614bfaf0a5331fb90b6d6a7d2dbcfafcdc652b16bfeaa9f,881930637,1,put the yellow and white mug on the right plate
+2,119307,PHB,home,horizon/entry_eval/raw/119307_plate.npz,b01a5a07ff83ab0be1907f391565436fb296d092423a9bd2d2749f02d40b6e2c,881930737,1,put the yellow and white mug on the right plate
+2,119300,HHA,home,horizon/entry_eval/raw/119300_home.npz,fef7cb38462f60b3c5526146ed72d9d0fd8a67f3d45a07bc7d81c200c9ae9c1d,881930037,0,put the white mug on the left plate
+2,119301,HHA,home,horizon/entry_eval/raw/119301_home.npz,cfaf49b3ea639709747456e9b01f5ea6f2f26cf4fa3fa1499af977ddec890341,881930137,0,put the white mug on the left plate
+2,119302,HHA,home,horizon/entry_eval/raw/119302_home.npz,ebe61aace3d7e08b3447afd7774ef11765e733450136fdca1bbf9ede47fea4a2,881930237,0,put the white mug on the left plate
+2,119303,HHA,home,horizon/entry_eval/raw/119303_home.npz,29d8db7484317ee94c495611438351838dc1973aa336e85e047d0108ed6e6c63,881930337,0,put the white mug on the left plate
+2,119304,HHA,home,horizon/entry_eval/raw/119304_home.npz,d71b499b6e093811d16fdf126c02397d53359565849aa506c30083067356d836,881930437,0,put the white mug on the left plate
+2,119305,HHA,home,horizon/entry_eval/raw/119305_home.npz,dee3b181840fab17e75c4f57e0c104988a7f2ce3a2ed7cdd32e89655c5491b81,881930537,0,put the white mug on the left plate
+2,119306,HHA,home,horizon/entry_eval/raw/119306_home.npz,d31b45ed3d3cac32ef8f4ffd823e5fe0bfdfbb9faad77f9f9529e639b681cb42,881930637,0,put the white mug on the left plate
+2,119307,HHA,home,horizon/entry_eval/raw/119307_home.npz,f94df5cca47de74886affa84c0b26ea396a3225bce7ddf3844c823e6c1cf3de1,881930737,0,put the white mug on the left plate
+2,119300,PHA,home,horizon/entry_eval/raw/119300_plate.npz,6db8830520c2981741a79d1f50fe3591a53c0b9df95aa73e2d312136ef05542e,881930037,0,put the white mug on the left plate
+2,119301,PHA,home,horizon/entry_eval/raw/119301_plate.npz,2cbef4c852d959e26991ea73078ebf8b57203bafbd517c1fae6d02ad97fba94d,881930137,0,put the white mug on the left plate
+2,119302,PHA,home,horizon/entry_eval/raw/119302_plate.npz,b83f65ddc23c9eb5331ca28eb34b565f111a5e19bd26b225824a8fe0e594b8bf,881930237,0,put the white mug on the left plate
+2,119303,PHA,home,horizon/entry_eval/raw/119303_plate.npz,b7cba2a46d93a8dc4181c10ee7bc055b1cb0fae6def3148ac91b77f0e02e3d00,881930337,0,put the white mug on the left plate
+2,119304,PHA,home,horizon/entry_eval/raw/119304_plate.npz,ac68800391ac657364d485e3c993d08ecd2fc60e1ee11be59f664d908ed5b4a4,881930437,0,put the white mug on the left plate
+2,119305,PHA,home,horizon/entry_eval/raw/119305_plate.npz,18d9759aa08275ec5ed9e6de033dcc69e37e21e86d58ca58dd4f5bcb272125fa,881930537,0,put the white mug on the left plate
+2,119306,PHA,home,horizon/entry_eval/raw/119306_plate.npz,c9c29a37797721c04614bfaf0a5331fb90b6d6a7d2dbcfafcdc652b16bfeaa9f,881930637,0,put the white mug on the left plate
+2,119307,PHA,home,horizon/entry_eval/raw/119307_plate.npz,b01a5a07ff83ab0be1907f391565436fb296d092423a9bd2d2749f02d40b6e2c,881930737,0,put the white mug on the left plate
+2,119300,PPB,plate,horizon/entry_eval/raw/119300_plate.npz,6db8830520c2981741a79d1f50fe3591a53c0b9df95aa73e2d312136ef05542e,881930037,1,put the yellow and white mug on the right plate
+2,119301,PPB,plate,horizon/entry_eval/raw/119301_plate.npz,2cbef4c852d959e26991ea73078ebf8b57203bafbd517c1fae6d02ad97fba94d,881930137,1,put the yellow and white mug on the right plate
+2,119302,PPB,plate,horizon/entry_eval/raw/119302_plate.npz,b83f65ddc23c9eb5331ca28eb34b565f111a5e19bd26b225824a8fe0e594b8bf,881930237,1,put the yellow and white mug on the right plate
+2,119303,PPB,plate,horizon/entry_eval/raw/119303_plate.npz,b7cba2a46d93a8dc4181c10ee7bc055b1cb0fae6def3148ac91b77f0e02e3d00,881930337,1,put the yellow and white mug on the right plate
+2,119304,PPB,plate,horizon/entry_eval/raw/119304_plate.npz,ac68800391ac657364d485e3c993d08ecd2fc60e1ee11be59f664d908ed5b4a4,881930437,1,put the yellow and white mug on the right plate
+2,119305,PPB,plate,horizon/entry_eval/raw/119305_plate.npz,18d9759aa08275ec5ed9e6de033dcc69e37e21e86d58ca58dd4f5bcb272125fa,881930537,1,put the yellow and white mug on the right plate
+2,119306,PPB,plate,horizon/entry_eval/raw/119306_plate.npz,c9c29a37797721c04614bfaf0a5331fb90b6d6a7d2dbcfafcdc652b16bfeaa9f,881930637,1,put the yellow and white mug on the right plate
+2,119307,PPB,plate,horizon/entry_eval/raw/119307_plate.npz,b01a5a07ff83ab0be1907f391565436fb296d092423a9bd2d2749f02d40b6e2c,881930737,1,put the yellow and white mug on the right plate
+3,119400,HHB,home,horizon/entry_eval/raw/119400_home.npz,e3386a02e40b2300a16718859f5e90b8cb25272eade659751a331f9d05c14d04,881940037,1,put the chocolate pudding to the right of the plate
+3,119401,HHB,home,horizon/entry_eval/raw/119401_home.npz,d90a1153faa785451439a9157359e292e9d2a459e210a68a67959d54f4b33c17,881940137,1,put the chocolate pudding to the right of the plate
+3,119402,HHB,home,horizon/entry_eval/raw/119402_home.npz,bc78b2fec41274c4cbaeb479ede945a318deb0d139d5a783d0f2a072ea267a9b,881940237,1,put the chocolate pudding to the right of the plate
+3,119403,HHB,home,horizon/entry_eval/raw/119403_home.npz,49de27e069fb2b778e3c98e5fbb33da9516a12de0baf92687bcf8caada55bf33,881940337,1,put the chocolate pudding to the right of the plate
+3,119404,HHB,home,horizon/entry_eval/raw/119404_home.npz,87d440ec717bfb5b5ffc770e35bdde41e4425985f8b239c8a156019d160d985a,881940437,1,put the chocolate pudding to the right of the plate
+3,119405,HHB,home,horizon/entry_eval/raw/119405_home.npz,1738556abf3a6f390881a81949530ffe810ea112f840baca7d0dc538b900d7d3,881940537,1,put the chocolate pudding to the right of the plate
+3,119406,HHB,home,horizon/entry_eval/raw/119406_home.npz,9e3834805c4935f8fe5c36611370f8e0a4e87dfb55c5e0f096306c3e6fda1e75,881940637,1,put the chocolate pudding to the right of the plate
+3,119407,HHB,home,horizon/entry_eval/raw/119407_home.npz,20191ff24fc985b59c2c0c75ce8d28f4fea627149393c971065e66c32e635997,881940737,1,put the chocolate pudding to the right of the plate
+3,119400,PHB,home,horizon/entry_eval/raw/119400_plate.npz,509e35a31c8e6c4fac1428cdce0abb1f4ebbfe23710755e1667c8ff05b20fb1b,881940037,1,put the chocolate pudding to the right of the plate
+3,119401,PHB,home,horizon/entry_eval/raw/119401_plate.npz,9b99c5289e7801dc5ad4c1b75f977c8ca2afb700733137b0791741acae5567bc,881940137,1,put the chocolate pudding to the right of the plate
+3,119402,PHB,home,horizon/entry_eval/raw/119402_plate.npz,6a5670699470fe1c5b1a85b8dd6d38be39db0e4d3e801df6e05247e982935821,881940237,1,put the chocolate pudding to the right of the plate
+3,119403,PHB,home,horizon/entry_eval/raw/119403_plate.npz,848abbea7f2e49c3deae417cddef9e75a85a5ef93a469f943ca9c22a60896c08,881940337,1,put the chocolate pudding to the right of the plate
+3,119404,PHB,home,horizon/entry_eval/raw/119404_plate.npz,e12bf3a336519e0e09ea28dd45867edc1bfb952c3dd0c223b14bd6286749558a,881940437,1,put the chocolate pudding to the right of the plate
+3,119405,PHB,home,horizon/entry_eval/raw/119405_plate.npz,b0087e671257416f1107bcd94dafaed159e051007779323922d6c98dc55983d6,881940537,1,put the chocolate pudding to the right of the plate
+3,119406,PHB,home,horizon/entry_eval/raw/119406_plate.npz,3f6dfc973fb423a0f70eeffc151ef7a3ea5e8201c9369a0e849035b0f3fe7336,881940637,1,put the chocolate pudding to the right of the plate
+3,119407,PHB,home,horizon/entry_eval/raw/119407_plate.npz,582c1f3e4ee543c0648649c33808cb01b6938ca5d6a74cca19419be904842150,881940737,1,put the chocolate pudding to the right of the plate
+3,119400,HHA,home,horizon/entry_eval/raw/119400_home.npz,e3386a02e40b2300a16718859f5e90b8cb25272eade659751a331f9d05c14d04,881940037,0,put the white mug on the plate
+3,119401,HHA,home,horizon/entry_eval/raw/119401_home.npz,d90a1153faa785451439a9157359e292e9d2a459e210a68a67959d54f4b33c17,881940137,0,put the white mug on the plate
+3,119402,HHA,home,horizon/entry_eval/raw/119402_home.npz,bc78b2fec41274c4cbaeb479ede945a318deb0d139d5a783d0f2a072ea267a9b,881940237,0,put the white mug on the plate
+3,119403,HHA,home,horizon/entry_eval/raw/119403_home.npz,49de27e069fb2b778e3c98e5fbb33da9516a12de0baf92687bcf8caada55bf33,881940337,0,put the white mug on the plate
+3,119404,HHA,home,horizon/entry_eval/raw/119404_home.npz,87d440ec717bfb5b5ffc770e35bdde41e4425985f8b239c8a156019d160d985a,881940437,0,put the white mug on the plate
+3,119405,HHA,home,horizon/entry_eval/raw/119405_home.npz,1738556abf3a6f390881a81949530ffe810ea112f840baca7d0dc538b900d7d3,881940537,0,put the white mug on the plate
+3,119406,HHA,home,horizon/entry_eval/raw/119406_home.npz,9e3834805c4935f8fe5c36611370f8e0a4e87dfb55c5e0f096306c3e6fda1e75,881940637,0,put the white mug on the plate
+3,119407,HHA,home,horizon/entry_eval/raw/119407_home.npz,20191ff24fc985b59c2c0c75ce8d28f4fea627149393c971065e66c32e635997,881940737,0,put the white mug on the plate
+3,119400,PHA,home,horizon/entry_eval/raw/119400_plate.npz,509e35a31c8e6c4fac1428cdce0abb1f4ebbfe23710755e1667c8ff05b20fb1b,881940037,0,put the white mug on the plate
+3,119401,PHA,home,horizon/entry_eval/raw/119401_plate.npz,9b99c5289e7801dc5ad4c1b75f977c8ca2afb700733137b0791741acae5567bc,881940137,0,put the white mug on the plate
+3,119402,PHA,home,horizon/entry_eval/raw/119402_plate.npz,6a5670699470fe1c5b1a85b8dd6d38be39db0e4d3e801df6e05247e982935821,881940237,0,put the white mug on the plate
+3,119403,PHA,home,horizon/entry_eval/raw/119403_plate.npz,848abbea7f2e49c3deae417cddef9e75a85a5ef93a469f943ca9c22a60896c08,881940337,0,put the white mug on the plate
+3,119404,PHA,home,horizon/entry_eval/raw/119404_plate.npz,e12bf3a336519e0e09ea28dd45867edc1bfb952c3dd0c223b14bd6286749558a,881940437,0,put the white mug on the plate
+3,119405,PHA,home,horizon/entry_eval/raw/119405_plate.npz,b0087e671257416f1107bcd94dafaed159e051007779323922d6c98dc55983d6,881940537,0,put the white mug on the plate
+3,119406,PHA,home,horizon/entry_eval/raw/119406_plate.npz,3f6dfc973fb423a0f70eeffc151ef7a3ea5e8201c9369a0e849035b0f3fe7336,881940637,0,put the white mug on the plate
+3,119407,PHA,home,horizon/entry_eval/raw/119407_plate.npz,582c1f3e4ee543c0648649c33808cb01b6938ca5d6a74cca19419be904842150,881940737,0,put the white mug on the plate
+3,119400,PPB,plate,horizon/entry_eval/raw/119400_plate.npz,509e35a31c8e6c4fac1428cdce0abb1f4ebbfe23710755e1667c8ff05b20fb1b,881940037,1,put the chocolate pudding to the right of the plate
+3,119401,PPB,plate,horizon/entry_eval/raw/119401_plate.npz,9b99c5289e7801dc5ad4c1b75f977c8ca2afb700733137b0791741acae5567bc,881940137,1,put the chocolate pudding to the right of the plate
+3,119402,PPB,plate,horizon/entry_eval/raw/119402_plate.npz,6a5670699470fe1c5b1a85b8dd6d38be39db0e4d3e801df6e05247e982935821,881940237,1,put the chocolate pudding to the right of the plate
+3,119403,PPB,plate,horizon/entry_eval/raw/119403_plate.npz,848abbea7f2e49c3deae417cddef9e75a85a5ef93a469f943ca9c22a60896c08,881940337,1,put the chocolate pudding to the right of the plate
+3,119404,PPB,plate,horizon/entry_eval/raw/119404_plate.npz,e12bf3a336519e0e09ea28dd45867edc1bfb952c3dd0c223b14bd6286749558a,881940437,1,put the chocolate pudding to the right of the plate
+3,119405,PPB,plate,horizon/entry_eval/raw/119405_plate.npz,b0087e671257416f1107bcd94dafaed159e051007779323922d6c98dc55983d6,881940537,1,put the chocolate pudding to the right of the plate
+3,119406,PPB,plate,horizon/entry_eval/raw/119406_plate.npz,3f6dfc973fb423a0f70eeffc151ef7a3ea5e8201c9369a0e849035b0f3fe7336,881940637,1,put the chocolate pudding to the right of the plate
+3,119407,PPB,plate,horizon/entry_eval/raw/119407_plate.npz,582c1f3e4ee543c0648649c33808cb01b6938ca5d6a74cca19419be904842150,881940737,1,put the chocolate pudding to the right of the plate

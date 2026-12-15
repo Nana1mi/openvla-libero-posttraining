@@ -1,0 +1,5 @@
+task,prompt,frames,tokens,seconds
+2,put the white mug on the left plate and put the yellow and white mug on the right plate; next put the white mug on the left plate,536,47,18.963237582996953
+2,put the white mug on the left plate and put the yellow and white mug on the right plate; next put the yellow and white mug on the right plate,735,49,25.92981587300892
+3,put the white mug on the plate and put the chocolate pudding to the right of the plate; next put the white mug on the plate,645,48,22.840158834005706
+3,put the white mug on the plate and put the chocolate pudding to the right of the plate; next put the chocolate pudding to the right of the plate,770,54,27.960203406983055

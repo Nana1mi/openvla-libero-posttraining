@@ -1,0 +1,129 @@
+task,arm,seed,text
+2,onlyA,118300,put the white mug on the left plate
+2,onlyA,118301,put the white mug on the left plate
+2,onlyA,118302,put the white mug on the left plate
+2,onlyA,118303,put the white mug on the left plate
+2,onlyA,118304,put the white mug on the left plate
+2,onlyA,118305,put the white mug on the left plate
+2,onlyA,118306,put the white mug on the left plate
+2,onlyA,118307,put the white mug on the left plate
+2,onlyB,118300,put the yellow and white mug on the right plate
+2,onlyB,118301,put the yellow and white mug on the right plate
+2,onlyB,118302,put the yellow and white mug on the right plate
+2,onlyB,118303,put the yellow and white mug on the right plate
+2,onlyB,118304,put the yellow and white mug on the right plate
+2,onlyB,118305,put the yellow and white mug on the right plate
+2,onlyB,118306,put the yellow and white mug on the right plate
+2,onlyB,118307,put the yellow and white mug on the right plate
+2,beforeA,118300,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118301,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118302,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118303,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118304,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118305,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118306,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeA,118307,put the white mug on the left plate before you put the yellow and white mug on the right plate
+2,beforeB,118300,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118301,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118302,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118303,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118304,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118305,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118306,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,beforeB,118307,put the yellow and white mug on the right plate before you put the white mug on the left plate
+2,afterA,118300,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118301,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118302,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118303,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118304,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118305,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118306,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterA,118307,put the yellow and white mug on the right plate after you put the white mug on the left plate
+2,afterB,118300,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118301,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118302,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118303,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118304,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118305,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118306,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,afterB,118307,put the white mug on the left plate after you put the yellow and white mug on the right plate
+2,guardA,118300,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118301,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118302,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118303,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118304,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118305,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118306,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardA,118307,"put the white mug on the left plate without touching the yellow and white mug, then put the yellow and white mug on the right plate"
+2,guardB,118300,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118301,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118302,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118303,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118304,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118305,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118306,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+2,guardB,118307,"put the yellow and white mug on the right plate without touching the white mug, then put the white mug on the left plate"
+3,onlyA,118400,put the white mug on the plate
+3,onlyA,118401,put the white mug on the plate
+3,onlyA,118402,put the white mug on the plate
+3,onlyA,118403,put the white mug on the plate
+3,onlyA,118404,put the white mug on the plate
+3,onlyA,118405,put the white mug on the plate
+3,onlyA,118406,put the white mug on the plate
+3,onlyA,118407,put the white mug on the plate
+3,onlyB,118400,put the chocolate pudding to the right of the plate
+3,onlyB,118401,put the chocolate pudding to the right of the plate
+3,onlyB,118402,put the chocolate pudding to the right of the plate
+3,onlyB,118403,put the chocolate pudding to the right of the plate
+3,onlyB,118404,put the chocolate pudding to the right of the plate
+3,onlyB,118405,put the chocolate pudding to the right of the plate
+3,onlyB,118406,put the chocolate pudding to the right of the plate
+3,onlyB,118407,put the chocolate pudding to the right of the plate
+3,beforeA,118400,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118401,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118402,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118403,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118404,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118405,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118406,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeA,118407,put the white mug on the plate before you put the chocolate pudding to the right of the plate
+3,beforeB,118400,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118401,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118402,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118403,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118404,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118405,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118406,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,beforeB,118407,put the chocolate pudding to the right of the plate before you put the white mug on the plate
+3,afterA,118400,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118401,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118402,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118403,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118404,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118405,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118406,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterA,118407,put the chocolate pudding to the right of the plate after you put the white mug on the plate
+3,afterB,118400,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118401,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118402,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118403,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118404,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118405,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118406,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,afterB,118407,put the white mug on the plate after you put the chocolate pudding to the right of the plate
+3,guardA,118400,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118401,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118402,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118403,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118404,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118405,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118406,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardA,118407,"put the white mug on the plate without touching the chocolate pudding, then put the chocolate pudding to the right of the plate"
+3,guardB,118400,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118401,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118402,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118403,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118404,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118405,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118406,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
+3,guardB,118407,"put the chocolate pudding to the right of the plate without touching the white mug, then put the white mug on the plate"
