@@ -1,0 +1,2 @@
+c26028dd6036dac4e317a988fb83829d81502778e5507f80ff691ab2f33b393f  oneshot-checkpoints.zip
+6a9246a8f79d8c89ad6d224b9cc164cfeab7fe0bce031ed85dcca83037cb672d  duo-checkpoints.zip

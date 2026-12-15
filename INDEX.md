@@ -1,6 +1,6 @@
 # 实验索引
 
-[回到总览](README.md) · [75 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [增量权重清单](ARTIFACTS.csv)
+[回到总览](README.md) · [78 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [最终权重](ARTIFACTS_20261216.csv) · [早期权重](ARTIFACTS.csv)
 
 ## 报告、协议与文献核查
 
@@ -26,6 +26,9 @@
 - [早期进展筛选会漏掉更有训练价值的成功吗？](horizon/delay_protocol.md)
 - [早进展与晚进展成功轨迹的留出比较](horizon/delay_results.md)
 - [早期进展筛选与成功样本价值](horizon/delay_training.md)
+- [单示范后训练补充试验　每个起点只有两次机会](horizon/duo_protocol.md)
+- [单示范后训练最终报告　每个训练起点两次机会](horizon/duo_results.md)
+- [两次机会的冷启动检验　EM 没有净增加成功同伴](horizon/duo_support.md)
 - [起点、语言与任务完成证据](horizon/entry_literature.md)
 - [R　把已完成的白杯和机械臂的位置分开](horizon/entry_protocol.md)
 - [R　白杯起点影响新动作的采样](horizon/entry_results.md)
@@ -38,6 +41,11 @@
 - [近邻阅读记录](horizon/LITERATURE.md)
 - [已归档问题](horizon/NEGATIVE_RESULTS.md)
 - [原创性对照](horizon/NOVELTY_MATRIX.md)
+- [单示范后训练第一阶段验收](horizon/oneshot_init.md)
+- [单示范后训练　OpenVLA-7B → EM → 原版 SRPO](horizon/oneshot_protocol.md)
+- [单示范后训练终验　EM 接原版 SRPO 与冻结基座持平](horizon/oneshot_results.md)
+- [单示范后训练　在线更新之前的配对结果](horizon/oneshot_round0.md)
+- [单示范后训练第一轮　EM 没有增加成功同伴的覆盖率](horizon/oneshot_round1.md)
 - [共享随机数和成功保留的解释边界](horizon/online2_pairing.md)
 - [原版 SRPO 第二轮在线确认方案](horizon/online2_protocol.md)
 - [原版 SRPO 第二轮闭环终点](horizon/online2_results.md)
@@ -64,9 +72,15 @@
 - [第二轮结束后的有限归因检验](horizon/probe2.md)
 - [原版 SRPO 最后一次教师纠正检验](horizon/probe2_results.md)
 - [第二批提示交换闭环复核](horizon/prompt_protocol.md)
+- [未知指令下的联立终点如何解释](horizon/ready_estimand.md)
+- [准备动作与等待的研究边界](horizon/ready_neighbors.md)
+- [Ready　答案尚未到达，能否先完成两种后续请求都受益的准备动作](horizon/ready_protocol.md)
+- [延迟明确目标的模拟评测](horizon/ready_results.md)
 - [禁令何时解除，目标是否必须持续成立？](horizon/release_notes.md)
 - [复测与已有数据研究的边界](horizon/renew_neighbors.md)
 - [白杯与布丁的独立复测](horizon/renew_protocol.md)
+- [白杯与布丁的独立复测](horizon/renew_results.md)
+- [独立训练池的监督差别](horizon/renew_training_audit.md)
 - [W　同一物理状态下的新指令与回退近邻](horizon/reopen_literature.md)
 - [W　中途改变主意时，短指令能否让策略重新打开容器](horizon/reopen_protocol.md)
 - [W　从半关闭状态重新打开](horizon/reopen_results.md)
@@ -112,8 +126,8 @@
 
 | 路径 | 表数 |
 |---|---:|
-| [.](./) | 18 |
-| [horizon](horizon/) | 25 |
+| [.](./) | 20 |
+| [horizon](horizon/) | 37 |
 | [horizon/access_eval](horizon/access_eval/) | 14 |
 | [horizon/attention_check](horizon/attention_check/) | 2 |
 | [horizon/balance](horizon/balance/) | 18 |
@@ -169,6 +183,99 @@
 | [horizon/delay](horizon/delay/) | 9 |
 | [horizon/delay/eval](horizon/delay/eval/) | 13 |
 | [horizon/draw_check](horizon/draw_check/) | 44 |
+| [horizon/duo](horizon/duo/) | 34 |
+| [horizon/duo/A](horizon/duo/A/) | 2 |
+| [horizon/duo/B](horizon/duo/B/) | 3 |
+| [horizon/duo/C1](horizon/duo/C1/) | 4 |
+| [horizon/duo/C2](horizon/duo/C2/) | 4 |
+| [horizon/duo/D1](horizon/duo/D1/) | 5 |
+| [horizon/duo/D2](horizon/duo/D2/) | 5 |
+| [horizon/duo/E1](horizon/duo/E1/) | 4 |
+| [horizon/duo/E2](horizon/duo/E2/) | 4 |
+| [horizon/duo/F1](horizon/duo/F1/) | 5 |
+| [horizon/duo/F2](horizon/duo/F2/) | 5 |
+| [horizon/duo/G1](horizon/duo/G1/) | 5 |
+| [horizon/duo/G2](horizon/duo/G2/) | 5 |
+| [horizon/duo/S](horizon/duo/S/) | 3 |
+| [horizon/duo/eval_A](horizon/duo/eval_A/) | 2 |
+| [horizon/duo/eval_A/block00](horizon/duo/eval_A/block00/) | 1 |
+| [horizon/duo/eval_A/block12](horizon/duo/eval_A/block12/) | 1 |
+| [horizon/duo/eval_B](horizon/duo/eval_B/) | 2 |
+| [horizon/duo/eval_B/block00](horizon/duo/eval_B/block00/) | 1 |
+| [horizon/duo/eval_B/block12](horizon/duo/eval_B/block12/) | 1 |
+| [horizon/duo/eval_C1](horizon/duo/eval_C1/) | 2 |
+| [horizon/duo/eval_C1/block00](horizon/duo/eval_C1/block00/) | 1 |
+| [horizon/duo/eval_C1/block12](horizon/duo/eval_C1/block12/) | 1 |
+| [horizon/duo/eval_C2](horizon/duo/eval_C2/) | 2 |
+| [horizon/duo/eval_C2/block00](horizon/duo/eval_C2/block00/) | 1 |
+| [horizon/duo/eval_C2/block12](horizon/duo/eval_C2/block12/) | 1 |
+| [horizon/duo/eval_D1](horizon/duo/eval_D1/) | 2 |
+| [horizon/duo/eval_D1/block00](horizon/duo/eval_D1/block00/) | 1 |
+| [horizon/duo/eval_D1/block12](horizon/duo/eval_D1/block12/) | 1 |
+| [horizon/duo/eval_D2](horizon/duo/eval_D2/) | 2 |
+| [horizon/duo/eval_D2/block00](horizon/duo/eval_D2/block00/) | 1 |
+| [horizon/duo/eval_D2/block12](horizon/duo/eval_D2/block12/) | 1 |
+| [horizon/duo/eval_E1](horizon/duo/eval_E1/) | 2 |
+| [horizon/duo/eval_E1/block00](horizon/duo/eval_E1/block00/) | 1 |
+| [horizon/duo/eval_E1/block12](horizon/duo/eval_E1/block12/) | 1 |
+| [horizon/duo/eval_E2](horizon/duo/eval_E2/) | 2 |
+| [horizon/duo/eval_E2/block00](horizon/duo/eval_E2/block00/) | 1 |
+| [horizon/duo/eval_E2/block12](horizon/duo/eval_E2/block12/) | 1 |
+| [horizon/duo/eval_F1](horizon/duo/eval_F1/) | 2 |
+| [horizon/duo/eval_F1/block00](horizon/duo/eval_F1/block00/) | 1 |
+| [horizon/duo/eval_F1/block12](horizon/duo/eval_F1/block12/) | 1 |
+| [horizon/duo/eval_F2](horizon/duo/eval_F2/) | 2 |
+| [horizon/duo/eval_F2/block00](horizon/duo/eval_F2/block00/) | 1 |
+| [horizon/duo/eval_F2/block12](horizon/duo/eval_F2/block12/) | 1 |
+| [horizon/duo/eval_G1](horizon/duo/eval_G1/) | 2 |
+| [horizon/duo/eval_G1/block00](horizon/duo/eval_G1/block00/) | 1 |
+| [horizon/duo/eval_G1/block12](horizon/duo/eval_G1/block12/) | 1 |
+| [horizon/duo/eval_G2](horizon/duo/eval_G2/) | 2 |
+| [horizon/duo/eval_G2/block00](horizon/duo/eval_G2/block00/) | 1 |
+| [horizon/duo/eval_G2/block12](horizon/duo/eval_G2/block12/) | 1 |
+| [horizon/duo/eval_S](horizon/duo/eval_S/) | 2 |
+| [horizon/duo/eval_S/block00](horizon/duo/eval_S/block00/) | 1 |
+| [horizon/duo/eval_S/block12](horizon/duo/eval_S/block12/) | 1 |
+| [horizon/duo/p1A](horizon/duo/p1A/) | 2 |
+| [horizon/duo/p1A/block00](horizon/duo/p1A/block00/) | 1 |
+| [horizon/duo/p1A/block08](horizon/duo/p1A/block08/) | 1 |
+| [horizon/duo/p1A/block16](horizon/duo/p1A/block16/) | 1 |
+| [horizon/duo/p1A/block24](horizon/duo/p1A/block24/) | 1 |
+| [horizon/duo/p1B](horizon/duo/p1B/) | 2 |
+| [horizon/duo/p1B/block00](horizon/duo/p1B/block00/) | 1 |
+| [horizon/duo/p1B/block08](horizon/duo/p1B/block08/) | 1 |
+| [horizon/duo/p1B/block16](horizon/duo/p1B/block16/) | 1 |
+| [horizon/duo/p1B/block24](horizon/duo/p1B/block24/) | 1 |
+| [horizon/duo/p1S](horizon/duo/p1S/) | 2 |
+| [horizon/duo/p1S/block00](horizon/duo/p1S/block00/) | 1 |
+| [horizon/duo/p1S/block08](horizon/duo/p1S/block08/) | 1 |
+| [horizon/duo/p1S/block16](horizon/duo/p1S/block16/) | 1 |
+| [horizon/duo/p1S/block24](horizon/duo/p1S/block24/) | 1 |
+| [horizon/duo/p2C](horizon/duo/p2C/) | 2 |
+| [horizon/duo/p2C/block00](horizon/duo/p2C/block00/) | 1 |
+| [horizon/duo/p2C/block08](horizon/duo/p2C/block08/) | 1 |
+| [horizon/duo/p2C/block16](horizon/duo/p2C/block16/) | 1 |
+| [horizon/duo/p2C/block24](horizon/duo/p2C/block24/) | 1 |
+| [horizon/duo/p2D](horizon/duo/p2D/) | 2 |
+| [horizon/duo/p2D/block00](horizon/duo/p2D/block00/) | 1 |
+| [horizon/duo/p2D/block08](horizon/duo/p2D/block08/) | 1 |
+| [horizon/duo/p2D/block16](horizon/duo/p2D/block16/) | 1 |
+| [horizon/duo/p2D/block24](horizon/duo/p2D/block24/) | 1 |
+| [horizon/duo/p2E](horizon/duo/p2E/) | 2 |
+| [horizon/duo/p2E/block00](horizon/duo/p2E/block00/) | 1 |
+| [horizon/duo/p2E/block08](horizon/duo/p2E/block08/) | 1 |
+| [horizon/duo/p2E/block16](horizon/duo/p2E/block16/) | 1 |
+| [horizon/duo/p2E/block24](horizon/duo/p2E/block24/) | 1 |
+| [horizon/duo/p2F](horizon/duo/p2F/) | 2 |
+| [horizon/duo/p2F/block00](horizon/duo/p2F/block00/) | 1 |
+| [horizon/duo/p2F/block08](horizon/duo/p2F/block08/) | 1 |
+| [horizon/duo/p2F/block16](horizon/duo/p2F/block16/) | 1 |
+| [horizon/duo/p2F/block24](horizon/duo/p2F/block24/) | 1 |
+| [horizon/duo/p2G](horizon/duo/p2G/) | 2 |
+| [horizon/duo/p2G/block00](horizon/duo/p2G/block00/) | 1 |
+| [horizon/duo/p2G/block08](horizon/duo/p2G/block08/) | 1 |
+| [horizon/duo/p2G/block16](horizon/duo/p2G/block16/) | 1 |
+| [horizon/duo/p2G/block24](horizon/duo/p2G/block24/) | 1 |
 | [horizon/duration](horizon/duration/) | 7 |
 | [horizon/duration/allocation_0](horizon/duration/allocation_0/) | 1 |
 | [horizon/duration/allocation_1](horizon/duration/allocation_1/) | 1 |
@@ -220,6 +327,99 @@
 | [horizon/marginal](horizon/marginal/) | 8 |
 | [horizon/mass_suffix](horizon/mass_suffix/) | 5 |
 | [horizon/noise_design](horizon/noise_design/) | 2 |
+| [horizon/oneshot](horizon/oneshot/) | 32 |
+| [horizon/oneshot/A](horizon/oneshot/A/) | 2 |
+| [horizon/oneshot/B](horizon/oneshot/B/) | 3 |
+| [horizon/oneshot/C1](horizon/oneshot/C1/) | 4 |
+| [horizon/oneshot/C2](horizon/oneshot/C2/) | 4 |
+| [horizon/oneshot/D1](horizon/oneshot/D1/) | 5 |
+| [horizon/oneshot/D2](horizon/oneshot/D2/) | 5 |
+| [horizon/oneshot/E1](horizon/oneshot/E1/) | 4 |
+| [horizon/oneshot/E2](horizon/oneshot/E2/) | 4 |
+| [horizon/oneshot/F1](horizon/oneshot/F1/) | 5 |
+| [horizon/oneshot/F2](horizon/oneshot/F2/) | 5 |
+| [horizon/oneshot/G1](horizon/oneshot/G1/) | 5 |
+| [horizon/oneshot/G2](horizon/oneshot/G2/) | 5 |
+| [horizon/oneshot/S](horizon/oneshot/S/) | 3 |
+| [horizon/oneshot/eval_A](horizon/oneshot/eval_A/) | 2 |
+| [horizon/oneshot/eval_A/block00](horizon/oneshot/eval_A/block00/) | 1 |
+| [horizon/oneshot/eval_A/block12](horizon/oneshot/eval_A/block12/) | 1 |
+| [horizon/oneshot/eval_B](horizon/oneshot/eval_B/) | 2 |
+| [horizon/oneshot/eval_B/block00](horizon/oneshot/eval_B/block00/) | 1 |
+| [horizon/oneshot/eval_B/block12](horizon/oneshot/eval_B/block12/) | 1 |
+| [horizon/oneshot/eval_C1](horizon/oneshot/eval_C1/) | 2 |
+| [horizon/oneshot/eval_C1/block00](horizon/oneshot/eval_C1/block00/) | 1 |
+| [horizon/oneshot/eval_C1/block12](horizon/oneshot/eval_C1/block12/) | 1 |
+| [horizon/oneshot/eval_C2](horizon/oneshot/eval_C2/) | 2 |
+| [horizon/oneshot/eval_C2/block00](horizon/oneshot/eval_C2/block00/) | 1 |
+| [horizon/oneshot/eval_C2/block12](horizon/oneshot/eval_C2/block12/) | 1 |
+| [horizon/oneshot/eval_D1](horizon/oneshot/eval_D1/) | 2 |
+| [horizon/oneshot/eval_D1/block00](horizon/oneshot/eval_D1/block00/) | 1 |
+| [horizon/oneshot/eval_D1/block12](horizon/oneshot/eval_D1/block12/) | 1 |
+| [horizon/oneshot/eval_D2](horizon/oneshot/eval_D2/) | 2 |
+| [horizon/oneshot/eval_D2/block00](horizon/oneshot/eval_D2/block00/) | 1 |
+| [horizon/oneshot/eval_D2/block12](horizon/oneshot/eval_D2/block12/) | 1 |
+| [horizon/oneshot/eval_E1](horizon/oneshot/eval_E1/) | 2 |
+| [horizon/oneshot/eval_E1/block00](horizon/oneshot/eval_E1/block00/) | 1 |
+| [horizon/oneshot/eval_E1/block12](horizon/oneshot/eval_E1/block12/) | 1 |
+| [horizon/oneshot/eval_E2](horizon/oneshot/eval_E2/) | 2 |
+| [horizon/oneshot/eval_E2/block00](horizon/oneshot/eval_E2/block00/) | 1 |
+| [horizon/oneshot/eval_E2/block12](horizon/oneshot/eval_E2/block12/) | 1 |
+| [horizon/oneshot/eval_F1](horizon/oneshot/eval_F1/) | 2 |
+| [horizon/oneshot/eval_F1/block00](horizon/oneshot/eval_F1/block00/) | 1 |
+| [horizon/oneshot/eval_F1/block12](horizon/oneshot/eval_F1/block12/) | 1 |
+| [horizon/oneshot/eval_F2](horizon/oneshot/eval_F2/) | 2 |
+| [horizon/oneshot/eval_F2/block00](horizon/oneshot/eval_F2/block00/) | 1 |
+| [horizon/oneshot/eval_F2/block12](horizon/oneshot/eval_F2/block12/) | 1 |
+| [horizon/oneshot/eval_G1](horizon/oneshot/eval_G1/) | 2 |
+| [horizon/oneshot/eval_G1/block00](horizon/oneshot/eval_G1/block00/) | 1 |
+| [horizon/oneshot/eval_G1/block12](horizon/oneshot/eval_G1/block12/) | 1 |
+| [horizon/oneshot/eval_G2](horizon/oneshot/eval_G2/) | 2 |
+| [horizon/oneshot/eval_G2/block00](horizon/oneshot/eval_G2/block00/) | 1 |
+| [horizon/oneshot/eval_G2/block12](horizon/oneshot/eval_G2/block12/) | 1 |
+| [horizon/oneshot/eval_S](horizon/oneshot/eval_S/) | 2 |
+| [horizon/oneshot/eval_S/block00](horizon/oneshot/eval_S/block00/) | 1 |
+| [horizon/oneshot/eval_S/block12](horizon/oneshot/eval_S/block12/) | 1 |
+| [horizon/oneshot/p1A](horizon/oneshot/p1A/) | 2 |
+| [horizon/oneshot/p1A/block00](horizon/oneshot/p1A/block00/) | 1 |
+| [horizon/oneshot/p1A/block08](horizon/oneshot/p1A/block08/) | 1 |
+| [horizon/oneshot/p1A/block16](horizon/oneshot/p1A/block16/) | 1 |
+| [horizon/oneshot/p1A/block24](horizon/oneshot/p1A/block24/) | 1 |
+| [horizon/oneshot/p1B](horizon/oneshot/p1B/) | 2 |
+| [horizon/oneshot/p1B/block00](horizon/oneshot/p1B/block00/) | 1 |
+| [horizon/oneshot/p1B/block08](horizon/oneshot/p1B/block08/) | 1 |
+| [horizon/oneshot/p1B/block16](horizon/oneshot/p1B/block16/) | 1 |
+| [horizon/oneshot/p1B/block24](horizon/oneshot/p1B/block24/) | 1 |
+| [horizon/oneshot/p1S](horizon/oneshot/p1S/) | 2 |
+| [horizon/oneshot/p1S/block00](horizon/oneshot/p1S/block00/) | 1 |
+| [horizon/oneshot/p1S/block08](horizon/oneshot/p1S/block08/) | 1 |
+| [horizon/oneshot/p1S/block16](horizon/oneshot/p1S/block16/) | 1 |
+| [horizon/oneshot/p1S/block24](horizon/oneshot/p1S/block24/) | 1 |
+| [horizon/oneshot/p2C](horizon/oneshot/p2C/) | 2 |
+| [horizon/oneshot/p2C/block00](horizon/oneshot/p2C/block00/) | 1 |
+| [horizon/oneshot/p2C/block08](horizon/oneshot/p2C/block08/) | 1 |
+| [horizon/oneshot/p2C/block16](horizon/oneshot/p2C/block16/) | 1 |
+| [horizon/oneshot/p2C/block24](horizon/oneshot/p2C/block24/) | 1 |
+| [horizon/oneshot/p2D](horizon/oneshot/p2D/) | 2 |
+| [horizon/oneshot/p2D/block00](horizon/oneshot/p2D/block00/) | 1 |
+| [horizon/oneshot/p2D/block08](horizon/oneshot/p2D/block08/) | 1 |
+| [horizon/oneshot/p2D/block16](horizon/oneshot/p2D/block16/) | 1 |
+| [horizon/oneshot/p2D/block24](horizon/oneshot/p2D/block24/) | 1 |
+| [horizon/oneshot/p2E](horizon/oneshot/p2E/) | 2 |
+| [horizon/oneshot/p2E/block00](horizon/oneshot/p2E/block00/) | 1 |
+| [horizon/oneshot/p2E/block08](horizon/oneshot/p2E/block08/) | 1 |
+| [horizon/oneshot/p2E/block16](horizon/oneshot/p2E/block16/) | 1 |
+| [horizon/oneshot/p2E/block24](horizon/oneshot/p2E/block24/) | 1 |
+| [horizon/oneshot/p2F](horizon/oneshot/p2F/) | 2 |
+| [horizon/oneshot/p2F/block00](horizon/oneshot/p2F/block00/) | 1 |
+| [horizon/oneshot/p2F/block08](horizon/oneshot/p2F/block08/) | 1 |
+| [horizon/oneshot/p2F/block16](horizon/oneshot/p2F/block16/) | 1 |
+| [horizon/oneshot/p2F/block24](horizon/oneshot/p2F/block24/) | 1 |
+| [horizon/oneshot/p2G](horizon/oneshot/p2G/) | 2 |
+| [horizon/oneshot/p2G/block00](horizon/oneshot/p2G/block00/) | 1 |
+| [horizon/oneshot/p2G/block08](horizon/oneshot/p2G/block08/) | 1 |
+| [horizon/oneshot/p2G/block16](horizon/oneshot/p2G/block16/) | 1 |
+| [horizon/oneshot/p2G/block24](horizon/oneshot/p2G/block24/) | 1 |
 | [horizon/online2](horizon/online2/) | 14 |
 | [horizon/online2/eval](horizon/online2/eval/) | 14 |
 | [horizon/online2/grpo/fit](horizon/online2/grpo/fit/) | 3 |
@@ -282,8 +482,9 @@
 | [horizon/prompt_repeat](horizon/prompt_repeat/) | 8 |
 | [horizon/readout](horizon/readout/) | 16 |
 | [horizon/readout/cv](horizon/readout/cv/) | 19 |
-| [horizon/renew](horizon/renew/) | 9 |
-| [horizon/renew/eval](horizon/renew/eval/) | 2 |
+| [horizon/ready](horizon/ready/) | 13 |
+| [horizon/renew](horizon/renew/) | 12 |
+| [horizon/renew/eval](horizon/renew/eval/) | 14 |
 | [horizon/reopen](horizon/reopen/) | 14 |
 | [horizon/rep](horizon/rep/) | 22 |
 | [horizon/replica_signal](horizon/replica_signal/) | 3 |

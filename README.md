@@ -1,8 +1,30 @@
 # OpenVLA post-training on LIBERO-Long
 
-**2026-12-15 · 研究快照**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [增量权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261215) · [文件校验](SHA256SUMS)
+**2026-12-16 · 最终归档**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [最新权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261216) · [文件校验](SHA256SUMS)
 
 本仓库记录 OpenVLA-7B 在 LIBERO-Long 上的后训练实验。重点考察样本路由、失败状态上的教师纠正、训练数据选择和组合任务中的信用分配。早期 SmolVLA 实验单列。所有机器人评测均在模拟器中进行。
+
+## 一条示范做熵最小化，再接两轮原版 SRPO，有效吗？
+
+**两组试验的预设终点均为 17/24，与冻结基座持平。** 同一条成功示范用于后训练。OpenVLA-7B 基座此前已在 LIBERO 上训练。EM 在自身动作前缀上最小化熵，只有 SFT 使用专家动作标签。随后按同一初始布局分组在线采样，每一轮都从该臂实际权重出发。
+
+| 方法 | 每组 8 条 · 第 1 轮 | 第 2 轮 | 每组 2 条 · 第 1 轮 | 第 2 轮 |
+|---|---:|---:|---:|---:|
+| 冻结及仅 EM（各自固定参考） | 17 | 17 | 17 | 17 |
+| GRPO | 16 | 16 | 16 | 19 |
+| 原版 SRPO | 14 | 17 | 16 | 13 |
+| EM + GRPO | 17 | 16 | 16 | 15 |
+| **EM + 原版 SRPO** | **16** | **17** | **19** | **17** |
+| 单示范 SFT + 原版 SRPO | 15 | 11 | 19 | 16 |
+
+分母均为同一组 24 个布局。两组终轮相对冻结的配对胜负分别为 5 胜 5 负、4 胜 4 负。训练布局与每组采样量同时变化，不能单独归因于组大小。补充试验把每个训练起点限制为两次机会，冻结和 EM 首轮都成功 23/32，都有 1 个全失败组和 7 个混合组。没有观察到稳定的冷启动改善。
+
+| 试验 | 协议与分析 | 主要代码 | 结果表 |
+|---|---|---|---|
+| 主试验 | [协议](horizon/oneshot_protocol.md) · [终验](horizon/oneshot_results.md) | [采样](horizon/oneshot_roll.py) · [训练](horizon/oneshot_fit.py) · [核验](horizon/oneshot_check.py) | [闭环](horizon/oneshot/round2_summary.csv) · [配对](horizon/oneshot/round2_pairs.csv) |
+| 冷启动补充 | [协议](horizon/duo_protocol.md) · [冷启动](horizon/duo_support.md) · [终验](horizon/duo_results.md) | [采样](horizon/duo_roll.py) · [训练](horizon/duo_fit.py) · [核验](horizon/duo_check.py) | [闭环](horizon/duo/round2_summary.csv) · [配对](horizon/duo/round2_pairs.csv) |
+
+主试验新增 256 条在线、312 条留出。补充试验新增 256 条在线、240 条留出，初始三臂的 72 条留出来自主试验。两组不能合并为独立复现。
 
 ## 原版 SRPO 的优势能否延续
 
@@ -30,8 +52,8 @@
 | 失败后是否值得原地重试 | 末四层 Q/V LoRA 的全新采集 30/48，失败重试 21/48，打乱 27/48，全重试 22/48，冻结 23/48。全新采集的增量集中在白杯与布丁 | [240 回合](horizon/retry_results.md) |
 | 是否存在只改两步才能修复的失败 | 在固定后缀的 42 条失败中未观察到，仅能回答开环反事实问题 | [320 次回放](horizon/credit_results.md) |
 | 委托任选时能否利用布局 | 同轮事后择优 23/24，独立噪声互选 19.75/24，固定较优分支和坐标回归均为 20/24 | [144 回合](horizon/option_results.md) |
-
-**独立复测进度**　[Renew](horizon/renew_protocol.md) 已独立采集 64 条训练轨迹，得到 40 条成功轨迹，并完成 [48 步 LoRA 训练](horizon/renew/fits.csv)。截至本快照，72 条独立留出评测尚未验收。训练数据的成功率不代表新模型在测试集的表现。
+| 白杯与布丁的复测能否重现增益 | 64 条训练采样和 72 条独立留出已验收。新旧权重各 13/24，冻结 11/24 | [Renew](horizon/renew_results.md) |
+| 目标尚未明确时能否兼顾两种请求 | 192 条轨迹中，等待的联立成功为 8/24，动作均值为 0/24 | [Ready](horizon/ready_results.md) |
 
 ## 如何复核
 
@@ -45,10 +67,37 @@ python -B verify_results.py
 
 - [实验索引](INDEX.md) 提供各目录的研究文档和 CSV。优先看各实验的终表、判据与结果报告。部分文件是较早的阶段快照，可能被后来的复测修订。
 - [ARTIFACTS.csv](ARTIFACTS.csv) 记录各压缩包中的增量权重及 SHA-256。[发布包校验值](RELEASE_SHA256.txt) 用于下载校验。完整基座、数据集与原始大规模仿真缓存未收录。
-- 训练和审计代码保留原实验相对目录。服务器标识和机器路径已替换，私有启动器、访问凭据、运行日志及调度状态已移除。部分脚本依赖原始轨迹、特定软件版本和设备设置，无法从公开文件直接重跑全量训练。源表中原始哈希对应采集时的文件，公开副本以 SHA256SUMS 为准。
+- 训练和审计代码保留原实验相对目录。服务器标识和机器路径已替换，私有启动器、访问凭据、运行日志及调度状态已移除。部分脚本依赖原始轨迹、特定软件版本和设备设置，无法从公开文件直接重跑全量训练。单示范试验的 `lineage.csv` 中 `data` 字段指向路径替换后的公开采样表摘要，[原始与公开摘要对照](TRAINING_SOURCES.csv)保留两者。权重及原始轨迹的摘要保持不变。
 - 本仓库属于探索性研究。单一训练池、单个任务或少数布局的正向结果均需独立验证。协议、机制诊断、仿真结果和合成检验在各自文档中区分。
 
-## 下载并校验训练产物
+## 单示范试验的检查点
+
+[2026-12-16 Release](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261216) 提供两组各 13 份检查点，包含初始 A/B/S 和两轮 C–G。三份初始化在两组中重复保存。每个压缩包有 30 个分卷。文件见[清单](ARTIFACTS_20261216.csv)、[分卷摘要](PARTS_20261216_SHA256.txt)和[整包摘要](RELEASE_20261216_SHA256.txt)。
+
+```bash
+gh release download results-20261216 -R Nana1mi/openvla-libero-posttraining --dir downloads --skip-existing
+python -B restore_artifacts.py downloads --snapshot 20261216
+```
+
+合并程序校验压缩包及各成员，不加载模型。需要复核权重来源时，可将校验后的两个 ZIP 按原目录结构解压到仓库根目录，使用 Python 3.11 或更高版本运行以下 CPU 检查。只复核统计表时直接执行上方的 verify_results.py 即可。
+
+```bash
+python -B horizon/oneshot_check.py --round 2
+python -B horizon/oneshot_mechanism.py 2
+python -B horizon/duo_check.py --round 2
+python -B horizon/duo_mechanism.py 2
+python -B horizon/duo_support_audit.py
+```
+
+## 训练代码入口
+
+- [主试验布局与示范检查](horizon/oneshot_plan.py)生成采样计划。[训练模块](horizon/oneshot_fit.py)的 `warm` 构造冻结、EM 和 SFT 三个起点，`online` 使用每轮新数据更新。公共损失见 [original_fit.py](horizon/original_fit.py)。
+- [补充试验计划](horizon/duo_plan.py)复用主试验初始化。[继续条件](horizon/duo_gate.py)仅读取两组在线采样，[路由核验](horizon/duo_support_audit.py)分别统计全成功、全失败和混合组。
+- [Renew](horizon/renew_fit.py) 和 [Ready](horizon/ready_eval.py) 对应独立复测与延迟指令评测。原始策略推理见 [native/policy.py](native/policy.py)，模型版本与分片摘要见 [native/fetch.py](native/fetch.py)。
+
+训练程序会检查已有目录并复用已完成的阶段。重新采样时应在单独的运行目录生成新计划，保留本仓库的归档表用于比对。需自行配置 LIBERO、模型、示范、设备及本地路径。依赖逐帧图像和隐状态的诊断需要原始仿真包。
+
+## 早期试验的训练产物
 
 在仓库根目录执行以下命令。也可以在 [GitHub Release](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261215) 手动下载所有 `.partNNN` 分卷及 `openvla-lora.zip`，放入同一个 `downloads` 目录，再执行第二条命令。
 

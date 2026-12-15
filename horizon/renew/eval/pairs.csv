@@ -1,0 +1,4 @@
+group,contrast,n,wins,losses,ties,delta,p
+all,old-base,24,4,2,18,0.08333333333333333,0.6875
+all,fresh-base,24,4,2,18,0.08333333333333333,0.6875
+all,fresh-old,24,2,2,20,0.0,1.0

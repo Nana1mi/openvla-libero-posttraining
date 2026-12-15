@@ -1,0 +1,2 @@
+continue_training,base_zero,em_zero,base_success,em_success,base_mixed,em_mixed,zero_to_mixed,zero_to_perfect,new_zeros,net,p
+1,1,1,23,23,7,7,0,1,1,0,1.0

@@ -40,6 +40,99 @@ def folds(path, n, expected):
     assert dict(hits) == expected, (path, hits)
     print(path, dict(hits))
 
+def verify_one_demo(folder, runs, artifacts):
+    import math
+    import statistics
+
+    def table(name):
+        return read(f"{folder}/{name}.csv")
+
+    def single(name):
+        row, = table(name)
+        return row
+
+    def digest(name):
+        return hashlib.sha256((root / "horizon" / folder / name).read_bytes()).hexdigest()
+
+    outcomes, starts, weights = {}, {}, {}
+    for item in table("round2_summary"):
+        label = item["label"]
+        ck = single(label + "/checkpoint")
+        weights[label] = artifacts[f"horizon/{folder}/{label}/weights.pt"]
+        assert ck["sha256"] == item["weights"] == weights[label]
+        assert digest(label + "/trace.csv") == ck["trace"]
+        rows = table("eval_" + label + "/episodes")
+        assert rows == table("eval_" + label + "/checked") and len(rows) == 24
+        values = outcomes[label] = {}
+        for r in rows:
+            key = r["seed"]
+            assert key not in values and r["policy"] == weights[label]
+            assert r["ok"] in {"0", "1"}
+            values[key] = int(r["ok"])
+            start = r["initial"], r["noise"], r["image"]
+            assert starts.setdefault(key, start) == start
+        assert len(starts) == 24 and sum(values.values()) == int(item["success"])
+    assert len(outcomes) == 13 and len(weights) == 13
+    for row in table("round2_pairs"):
+        x, y = row["contrast"].split("-")
+        diffs = [outcomes[x][s] - outcomes[y][s] for s in starts]
+        w, l = diffs.count(1), diffs.count(-1)
+        p = min(1.0, 2 * sum(math.comb(w+l, j) for j in range(min(w,l)+1)) / 2**(w+l))
+        assert [int(row[k]) for k in ("wins", "losses", "ties", "net")] == [w,l,24-w-l,w-l]
+        assert abs(float(row["p"]) - p) < 1e-12
+    pools = set()
+    for stage in (1, 2):
+        for arm, initial in zip("CDEFG", "AABBS"):
+            label = arm + str(stage)
+            src = initial if stage == 1 else arm + "1"
+            tag = "p1" + src if stage == 1 else "p2" + arm
+            pools.add(tag)
+            lineage = single(label + "/lineage")
+            assert lineage["pool"] == tag and lineage["parent"] == weights[src]
+            assert lineage["data"] == digest(tag + "/episodes.csv")
+            rows = table(tag + "/episodes")
+            routes = table(label + "/routes")
+            assert rows == table(tag + "/checked") and len(rows) == len(routes) == 32
+            assert len({r["seed"] for r in rows}) == 32 // runs
+            assert len(table(label + "/trace")) == 10
+            for i in range(0, 32, runs):
+                group = rows[i:i+runs]
+                assert len({(r["seed"], r["initial"]) for r in group}) == 1
+                wins = [int(r["ok"]) for r in group]
+                for j, r in enumerate(group):
+                    route = routes[i+j]
+                    assert r["seed"] not in starts and r["policy"] == weights[src]
+                    assert r["sha256"] == route["student"]
+                    adv = (wins[j] - sum(wins)/runs)/(statistics.stdev(wins)+1e-6)
+                    assert abs(adv - float(route["adv"])) < 1e-8
+                    distill = not wins[j] and any(wins)
+                    assert int(route["sdpo"]) == int(distill)
+                    assert int(route["fallback"]) == int(not any(wins))
+                    assert route["teacher"] == (group[wins.index(1)]["sha256"] if distill else "")
+    assert len(pools) == 8
+    print(folder, {k: sum(v.values()) for k, v in outcomes.items()})
+    return starts, outcomes
+
+
+def verify_final():
+    paired("renew/eval", 24, dict(base=11,old=13,fresh=13))
+    ready = read("ready/episodes.csv")
+    assert ready == read("ready/checked.csv") and len(ready) == 192
+    y = {(r["seed"], r["mode"], r["goal"]): int(r["ok"]) for r in ready}
+    seeds = {r["seed"] for r in ready}
+    assert len(seeds) == 24 and len(y) == 192
+    joint = {a: sum(y[s,a,"A"] * y[s,a,"B"] for s in seeds) for a in "WGHM"}
+    assert joint == dict(W=8,G=0,H=0,M=0)
+    print("Ready joint", joint)
+    with (root / "ARTIFACTS_20261216.csv").open(encoding="utf8", newline="") as f:
+        artifacts = {row["path"]: row["sha256"] for row in csv.DictReader(f)}
+    assert len(artifacts) == 26
+    s, x = verify_one_demo("oneshot", 8, artifacts)
+    t, y = verify_one_demo("duo", 2, artifacts)
+    assert s == t and all(x[a] == y[a] for a in "ABS")
+    print("Verified the two panels with shared starting evaluations.")
+
+
 def main():
     lines = (root / "SHA256SUMS").read_text(encoding="utf8").splitlines()
     for line in lines:
@@ -75,6 +168,7 @@ def main():
     train = read("renew/episodes.csv")
     assert len(train)==64 and sum(int(r["ok"]) for r in train)==40
     assert len(read("renew/updates.csv"))==48
+    verify_final()
     print("Verified paired outcomes, teacher probes, credit, options and the replication training pool.")
 
 if __name__ == "__main__":

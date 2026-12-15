@@ -31,11 +31,12 @@ def check(handle, expected, label, output=None):
     return size
 
 
-def restore(folder):
-    parts = manifest("PARTS_SHA256.txt")
-    with (ROOT / "ARTIFACTS.csv").open(encoding="utf8", newline="") as f:
+def restore(folder, version="20261215"):
+    suffix = "_20261216" if version == "20261216" else ""
+    parts = manifest(f"PARTS{suffix}_SHA256.txt")
+    with (ROOT / f"ARTIFACTS{suffix}.csv").open(encoding="utf8", newline="") as f:
         rows = list(csv.DictReader(f))
-    for name, digest in manifest("RELEASE_SHA256.txt").items():
+    for name, digest in manifest(f"RELEASE{suffix}_SHA256.txt").items():
         archive = folder / name
         if not archive.exists():
             volumes = sorted(p for p in parts if p.startswith(name + ".part"))
@@ -66,4 +67,6 @@ def restore(folder):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
-    restore(parser.parse_args().folder)
+    parser.add_argument("--snapshot", choices=["20261215", "20261216"], default="20261215")
+    args = parser.parse_args()
+    restore(args.folder, args.snapshot)

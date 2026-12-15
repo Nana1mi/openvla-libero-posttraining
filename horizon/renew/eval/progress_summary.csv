@@ -1,0 +1,4 @@
+task,arm,ok,A,B,both_ever,A_only,B_only,neither,lostA,recoveredA
+3,base,11,14,14,11,3,3,7,5,5
+3,old,13,18,17,14,4,3,3,6,5
+3,fresh,13,17,16,13,4,3,4,5,5

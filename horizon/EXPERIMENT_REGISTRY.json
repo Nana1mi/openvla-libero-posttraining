@@ -1,6 +1,24 @@
 {
-  "snapshot": "2026-12-15",
+  "snapshot": "2026-12-16",
   "runs": [
+    {
+      "id": "duo",
+      "status": "256 online, 240 new and 72 reused evaluations. F2 vs A 17/24 vs 17/24.",
+      "protocol": "duo_protocol.md",
+      "result_report": "duo_results.md"
+    },
+    {
+      "id": "oneshot",
+      "status": "256 online and 312 evaluations. F2 vs A 17/24 vs 17/24.",
+      "protocol": "oneshot_protocol.md",
+      "result_report": "oneshot_results.md"
+    },
+    {
+      "id": "ready",
+      "status": "192 evaluations. Mean prefix 0/24 vs wait 8/24 joint successes.",
+      "protocol": "ready_protocol.md",
+      "result_report": "ready_results.md"
+    },
     {
       "id": "option",
       "status": "144/144 verified; choice gate not met",
@@ -9,8 +27,9 @@
     },
     {
       "id": "renew",
-      "status": "64/64 training samples verified; fit verified; held-out results pending",
-      "protocol": "renew_protocol.md"
+      "status": "64 training and 72 held out. Fresh 13/24 vs frozen 11/24.",
+      "protocol": "renew_protocol.md",
+      "result_report": "renew_results.md"
     },
     {
       "id": "retry",

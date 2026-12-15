@@ -1,5 +1,9 @@
 # 近邻阅读记录
 
+2026-12-15 15:02 香港时间。[Ready 近邻](ready_neighbors.md)及[推导](ready_estimand.md)核查 Ask, Relax, or Act? 表 1–2、Start Suppression 第 V-A 节、iKUN 第 4–5 节。已有基于物理可达性的首命令干预，不能把保留选择本身当作新算法。
+
+2026-12-15 14:01 香港时间。[训练池审计](renew_training_audit.md) 核查 FrameSkip 帧选择与夹爪过渡消融、Simple-to-Complex 结构化采集。阶段覆盖差别本身不足以作方法贡献。
+
 2026-12-15 12:44 香港时间。[布局与轨迹差异](renew_neighbors.md) 核读 DiscoDemo 同一摆放起点的多样性分析、Memorize, Adapt, Ignore 的因素混杂、SIEVE 的固定预算消融，以及 MiDAS 的少样本残差学习。普通布局广度与模仿适配不主张新颖性。
 
 2026-12-15 11:56 香港时间。[委托与目标选择](option_neighbors.md)与[方法对照](option_overlap.md)查阅 VLA Grounder、Mostly Harmless、MARS、能力区域、组合可行集与多解 RLVR。把用户指令编译为短命令是强参照，单独的语言改写和技能选择均非独立贡献。
