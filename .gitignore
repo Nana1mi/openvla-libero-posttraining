@@ -13,3 +13,5 @@ __pycache__/
 **/raw/
 native/model/
 native/deps/
+downloads/
+*.zip.part*

@@ -1,6 +1,6 @@
 # OpenVLA post-training on LIBERO-Long
 
-**2026-12-15 · 研究快照**　实验索引（内部运行记录未收录） · [逐回合复算](verify_results.py) · [增量权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261215) · 文件校验（内部运行记录未收录）
+**2026-12-15 · 研究快照**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [增量权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261215) · [文件校验](SHA256SUMS)
 
 本仓库记录 OpenVLA-7B 在 LIBERO-Long 上的后训练实验。重点考察样本路由、失败状态上的教师纠正、训练数据选择和组合任务中的信用分配。早期 SmolVLA 实验单列。所有机器人评测均在模拟器中进行。
 
@@ -43,7 +43,25 @@ python -B verify_results.py
 
 脚本校验公开文件摘要，按逐回合记录重算主要结果，检查配对、训练池规模及采样臂。不同试验共享部分布局与数据，不能把所有 CSV 的行数相加作为独立样本数。
 
-- 实验索引（内部运行记录未收录） 提供各目录的研究文档和 CSV。优先看各实验的终表、判据与结果报告。部分文件是较早的阶段快照，可能被后来的复测修订。
+- [实验索引](INDEX.md) 提供各目录的研究文档和 CSV。优先看各实验的终表、判据与结果报告。部分文件是较早的阶段快照，可能被后来的复测修订。
 - [ARTIFACTS.csv](ARTIFACTS.csv) 记录各压缩包中的增量权重及 SHA-256。[发布包校验值](RELEASE_SHA256.txt) 用于下载校验。完整基座、数据集与原始大规模仿真缓存未收录。
 - 训练和审计代码保留原实验相对目录。服务器标识和机器路径已替换，私有启动器、访问凭据、运行日志及调度状态已移除。部分脚本依赖原始轨迹、特定软件版本和设备设置，无法从公开文件直接重跑全量训练。源表中原始哈希对应采集时的文件，公开副本以 SHA256SUMS 为准。
 - 本仓库属于探索性研究。单一训练池、单个任务或少数布局的正向结果均需独立验证。协议、机制诊断、仿真结果和合成检验在各自文档中区分。
+
+## 下载并校验训练产物
+
+在仓库根目录执行以下命令。也可以在 [GitHub Release](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261215) 手动下载所有 `.partNNN` 分卷及 `openvla-lora.zip`，放入同一个 `downloads` 目录，再执行第二条命令。
+
+```bash
+gh release download results-20261215 -R Nana1mi/openvla-libero-posttraining --dir downloads --skip-existing
+python -B restore_artifacts.py downloads
+```
+
+[合并脚本](restore_artifacts.py) 使用仓库中的[分卷摘要](PARTS_SHA256.txt)、[整包摘要](RELEASE_SHA256.txt)和[文件清单](ARTIFACTS.csv)逐级校验。脚本保留分卷，不解压或执行权重文件。已有整包只做校验。下载和合并共需约 650 MB 空间。
+
+| 压缩包 | 内容 | 文件数 |
+|---|---|---:|
+| `openvla-srpo-round1.zip` | 第一轮在线训练的五个非冻结对照 | 5 |
+| `openvla-srpo-round2.zip` | 第二轮在线训练的五个非冻结对照 | 5 |
+| `openvla-lora.zip` | LoRA 增量权重，含 Renew 复测 | 11 |
+| `early-heads.zip` | 早期动作头与选择器 | 93 |
