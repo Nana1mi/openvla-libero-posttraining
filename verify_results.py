@@ -4,6 +4,8 @@ import hashlib
 from collections import Counter
 from pathlib import Path
 
+import verify_emr2
+
 root = Path(__file__).resolve().parent
 if not __debug__:
     raise SystemExit("Run Python without -O to enable all checks.")
@@ -169,6 +171,7 @@ def main():
     assert len(train)==64 and sum(int(r["ok"]) for r in train)==40
     assert len(read("renew/updates.csv"))==48
     verify_final()
+    verify_emr2.main()
     print("Verified paired outcomes, teacher probes, credit, options and the replication training pool.")
 
 if __name__ == "__main__":

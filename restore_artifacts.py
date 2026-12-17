@@ -32,7 +32,7 @@ def check(handle, expected, label, output=None):
 
 
 def restore(folder, version="20261215"):
-    suffix = "_20261216" if version == "20261216" else ""
+    suffix = "" if version == "20261215" else "_" + version
     parts = manifest(f"PARTS{suffix}_SHA256.txt")
     with (ROOT / f"ARTIFACTS{suffix}.csv").open(encoding="utf8", newline="") as f:
         rows = list(csv.DictReader(f))
@@ -67,6 +67,6 @@ def restore(folder, version="20261215"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
-    parser.add_argument("--snapshot", choices=["20261215", "20261216"], default="20261215")
+    parser.add_argument("--snapshot", choices=["20261215", "20261216", "20261217"], default="20261215")
     args = parser.parse_args()
     restore(args.folder, args.snapshot)

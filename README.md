@@ -1,8 +1,22 @@
 # OpenVLA post-training on LIBERO-Long
 
-**2026-12-16 · 最终归档**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [最新权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261216) · [文件校验](SHA256SUMS)
+**2026-12-17 · 新布局确认**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [最新权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261217) · [文件校验](SHA256SUMS)
 
 本仓库记录 OpenVLA-7B 在 LIBERO-Long 上的后训练实验。重点考察样本路由、失败状态上的教师纠正、训练数据选择和组合任务中的信用分配。早期 SmolVLA 实验单列。所有机器人评测均在模拟器中进行。
+
+## 加大更新力度后，单示范 EM + SRPO 能否在新布局上保持收益？
+
+**独立确认中，EM10 + SRPO 成功 34/48，冻结基座 33/48。** 24 个新布局各测两次，两张噪声表分别净增 5 次、净减 4 次。合并后 8 胜、7 负、33 平，双侧精确 p=1。按布局重采样的 95% 区间为 −12.50 至 +18.75 个百分点。结果未通过预设确认标准，也不能据此认定两者等效。
+
+| 评测 | 冻结 A | EM10 B | 单示范 SFT30 | EM10 + SRPO 300 步 |
+|---|---:|---:|---:|---:|
+| 开发集，+92 和 +93 | 31/48 | 31/48 | 34/48 | 34/48 |
+| 新布局，+95 和 +96 | 33/48 | 31/48 | 32/48 | 34/48 |
+
+EMR2 对每个起点复用该策略在 20 个训练布局上采集的 64 条轨迹，在固定池上进行 300 步优化。下节的原始试验则在每轮更新后重新采样。两项试验分别回答更新强度和多轮在线学习的问题。
+
+- [完整报告](horizon/emr2/results.md) · [确认协议](horizon/emr2/protocol.md) · [初始化诊断](horizon/emr2/diagnostics.md) · [528 条新增闭环记录](horizon/emr2/episodes/) · [配对统计](horizon/emr2/paired.csv)
+- [构造训练池](horizon/emr2_pool.py) · [初始化](horizon/emr2_warm.py) · [训练](horizon/emr2_fit.py) · [评测](horizon/emr2_roll.py) · [复算](verify_emr2.py)
 
 ## 一条示范做熵最小化，再接两轮原版 SRPO，有效吗？
 
@@ -69,6 +83,16 @@ python -B verify_results.py
 - [ARTIFACTS.csv](ARTIFACTS.csv) 记录各压缩包中的增量权重及 SHA-256。[发布包校验值](RELEASE_SHA256.txt) 用于下载校验。完整基座、数据集与原始大规模仿真缓存未收录。
 - 训练和审计代码保留原实验相对目录。服务器标识和机器路径已替换，私有启动器、访问凭据、运行日志及调度状态已移除。部分脚本依赖原始轨迹、特定软件版本和设备设置，无法从公开文件直接重跑全量训练。单示范试验的 `lineage.csv` 中 `data` 字段指向路径替换后的公开采样表摘要，[原始与公开摘要对照](TRAINING_SOURCES.csv)保留两者。权重及原始轨迹的摘要保持不变。
 - 本仓库属于探索性研究。单一训练池、单个任务或少数布局的正向结果均需独立验证。协议、机制诊断、仿真结果和合成检验在各自文档中区分。
+
+## EMR2 检查点与复算
+
+[12 月 17 日发布包](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261217)含 [9 份新增权重](ARTIFACTS_20261217.csv)。合并程序核验 [21 个分卷](PARTS_20261217_SHA256.txt)、[整包摘要](RELEASE_20261217_SHA256.txt)以及包内各文件。A 和 B 沿用下方 12 月 16 日的检查点。仅复算表格时只需最后一条命令。
+
+```bash
+gh release download results-20261217 -R Nana1mi/openvla-libero-posttraining --dir downloads --skip-existing
+python -B restore_artifacts.py downloads --snapshot 20261217
+python -B verify_emr2.py
+```
 
 ## 单示范试验的检查点
 

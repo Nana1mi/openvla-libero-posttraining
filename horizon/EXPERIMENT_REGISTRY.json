@@ -1,6 +1,12 @@
 {
-  "snapshot": "2026-12-16",
+  "snapshot": "2026-12-17",
   "runs": [
+    {
+      "id": "emr2",
+      "status": "528 new evaluations, 48 reused. Fixed-pool EM10 + SRPO 300 vs frozen on fresh layouts: 34/48 vs 33/48. Confirmation criterion not met.",
+      "protocol": "emr2/protocol.md",
+      "result_report": "emr2/results.md"
+    },
     {
       "id": "duo",
       "status": "256 online, 240 new and 72 reused evaluations. F2 vs A 17/24 vs 17/24.",

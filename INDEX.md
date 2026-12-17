@@ -1,6 +1,6 @@
 # 实验索引
 
-[回到总览](README.md) · [78 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [最终权重](ARTIFACTS_20261216.csv) · [早期权重](ARTIFACTS.csv)
+[回到总览](README.md) · [79 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [EMR2 权重](ARTIFACTS_20261217.csv) · [两轮在线权重](ARTIFACTS_20261216.csv) · [早期权重](ARTIFACTS.csv)
 
 ## 报告、协议与文献核查
 
@@ -29,6 +29,9 @@
 - [单示范后训练补充试验　每个起点只有两次机会](horizon/duo_protocol.md)
 - [单示范后训练最终报告　每个训练起点两次机会](horizon/duo_results.md)
 - [两次机会的冷启动检验　EM 没有净增加成功同伴](horizon/duo_support.md)
+- [EMR2 下一步实验：单示范 EM+SRPO 的诊断与再检验（2026-12-17）](horizon/emr2/diagnostics.md)
+- [EMR2 开发与确认协议（2026-12-17）](horizon/emr2/protocol.md)
+- [EMR2 · 增加单示范 EM + SRPO 的更新步数后，收益能否在新布局上保持？](horizon/emr2/results.md)
 - [起点、语言与任务完成证据](horizon/entry_literature.md)
 - [R　把已完成的白杯和机械臂的位置分开](horizon/entry_protocol.md)
 - [R　白杯起点影响新动作的采样](horizon/entry_results.md)
@@ -126,7 +129,7 @@
 
 | 路径 | 表数 |
 |---|---:|
-| [.](./) | 20 |
+| [.](./) | 21 |
 | [horizon](horizon/) | 37 |
 | [horizon/access_eval](horizon/access_eval/) | 14 |
 | [horizon/attention_check](horizon/attention_check/) | 2 |
@@ -292,6 +295,19 @@
 | [horizon/duration/scale/shrink_0](horizon/duration/scale/shrink_0/) | 1 |
 | [horizon/duration/scale/shrink_1](horizon/duration/scale/shrink_1/) | 1 |
 | [horizon/eight](horizon/eight/) | 29 |
+| [horizon/emr2](horizon/emr2/) | 4 |
+| [horizon/emr2/episodes](horizon/emr2/episodes/) | 22 |
+| [horizon/emr2/traces/em_exp10](horizon/emr2/traces/em_exp10/) | 1 |
+| [horizon/emr2/traces/em_exp30](horizon/emr2/traces/em_exp30/) | 1 |
+| [horizon/emr2/traces/em_self100](horizon/emr2/traces/em_self100/) | 1 |
+| [horizon/emr2/traces/em_self30](horizon/emr2/traces/em_self30/) | 1 |
+| [horizon/emr2/traces/grpoA300](horizon/emr2/traces/grpoA300/) | 1 |
+| [horizon/emr2/traces/grpoB300](horizon/emr2/traces/grpoB300/) | 1 |
+| [horizon/emr2/traces/peerB](horizon/emr2/traces/peerB/) | 1 |
+| [horizon/emr2/traces/sft30](horizon/emr2/traces/sft30/) | 1 |
+| [horizon/emr2/traces/srpoA](horizon/emr2/traces/srpoA/) | 1 |
+| [horizon/emr2/traces/srpoB](horizon/emr2/traces/srpoB/) | 1 |
+| [horizon/emr2/traces/srpoBs](horizon/emr2/traces/srpoBs/) | 1 |
 | [horizon/entropy_pools](horizon/entropy_pools/) | 6 |
 | [horizon/entry_eval](horizon/entry_eval/) | 11 |
 | [horizon/event_sampling/16](horizon/event_sampling/16/) | 3 |
