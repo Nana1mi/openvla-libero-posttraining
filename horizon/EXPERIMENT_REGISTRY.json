@@ -1,6 +1,23 @@
 {
-  "snapshot": "2026-12-17",
+  "snapshot": "2026-12-18",
   "runs": [
+    {
+      "id": "p1_grpo",
+      "status": "Interim at 18:59 UTC+8. A and C completed six rounds (4/24 and 1/24). B and D were collecting round 3 rollouts.",
+      "protocol": "p1_protocol.md",
+      "result_report": "p1_results.md"
+    },
+    {
+      "id": "p1_l90",
+      "status": "360 coarse-screen evaluations plus 240 sampling evaluations. Selected task 55 (2/24).",
+      "result_report": "p1_l90_results.md"
+    },
+    {
+      "id": "p0_libero10",
+      "status": "245/500 standard greedy. G=8 follow-up did not meet the tested LIBERO-10 cold-start criterion.",
+      "protocol": "p0_protocol.md",
+      "result_report": "p0_results.md"
+    },
     {
       "id": "emr2",
       "status": "528 new evaluations, 48 reused. Fixed-pool EM10 + SRPO 300 vs frozen on fresh layouts: 34/48 vs 33/48. Confirmation criterion not met.",

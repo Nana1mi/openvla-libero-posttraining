@@ -1,0 +1,2 @@
+stage,task,layout,rep,temp,noise,ok,n,first,final_goals,ng,initial,file,sha256,seconds
+probe,0,0,,greedy,,0,520,-1,00,2,11ed28b2df424a5f3490e5d5220c3e13d623b9544c34441da365f3aca7054f21,horizon/p0/probe/raw/task00_init00.npz,521cc8411251e73b73a50d0d6da4a0c7f95b72bfb71410ac9e914f132c031ecf,88.7

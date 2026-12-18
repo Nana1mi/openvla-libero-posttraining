@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 import verify_emr2
+import verify_p1
 
 root = Path(__file__).resolve().parent
 if not __debug__:
@@ -172,6 +173,7 @@ def main():
     assert len(read("renew/updates.csv"))==48
     verify_final()
     verify_emr2.main()
+    verify_p1.main()
     print("Verified paired outcomes, teacher probes, credit, options and the replication training pool.")
 
 if __name__ == "__main__":

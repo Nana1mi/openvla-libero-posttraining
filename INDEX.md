@@ -1,8 +1,15 @@
 # 实验索引
 
-[回到总览](README.md) · [79 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [EMR2 权重](ARTIFACTS_20261217.csv) · [两轮在线权重](ARTIFACTS_20261216.csv) · [早期权重](ARTIFACTS.csv)
+[回到总览](README.md) · [82 项实验记录](horizon/EXPERIMENT_REGISTRY.json) · [EMR2 权重](ARTIFACTS_20261217.csv) · [两轮在线权重](ARTIFACTS_20261216.csv) · [早期权重](ARTIFACTS.csv)
 
 ## 报告、协议与文献核查
+
+- [Phase 0　困难任务筛选：标准贪心评测、温度扫描与 G=8 全失败组统计](horizon/p0_protocol.md)
+- [Phase 0 结果　LIBERO-10 标准贪心、温度扫描与 G=8 全失败组](horizon/p0_results.md)
+- [路线 B　LIBERO-90 粗筛（2026-12-18）](horizon/p1_l90_results.md)
+- [Phase 1 协议　单示范初始化 + 多轮在线 GRPO（路线 B，任务 55）](horizon/p1_protocol.md)
+- [Phase 1 初始化评测（2026-12-18）](horizon/p1_init_eval.md)
+- [单示范初始化与在线 GRPO · 18:59 中期结果](horizon/p1_results.md)
 
 - [阶段起点与子任务技能的重叠审计](horizon/access_literature.md)
 - [Q　同一请求下，第二个动作技能何时可用？](horizon/access_protocol.md)
@@ -461,6 +468,80 @@
 | [horizon/original_pool](horizon/original_pool/) | 12 |
 | [horizon/original_precision](horizon/original_precision/) | 3 |
 | [horizon/original_teacher](horizon/original_teacher/) | 4 |
+| [horizon/p0/greedy](horizon/p0/greedy/) | 2 |
+| [horizon/p0/groups](horizon/p0/groups/) | 4 |
+| [horizon/p0/probe](horizon/p0/probe/) | 1 |
+| [horizon/p0/sweep](horizon/p0/sweep/) | 2 |
+| [horizon/p1](horizon/p1/) | 1 |
+| [horizon/p1/fit/A_r1](horizon/p1/fit/A_r1/) | 1 |
+| [horizon/p1/fit/A_r2](horizon/p1/fit/A_r2/) | 1 |
+| [horizon/p1/fit/A_r3](horizon/p1/fit/A_r3/) | 1 |
+| [horizon/p1/fit/A_r4](horizon/p1/fit/A_r4/) | 1 |
+| [horizon/p1/fit/A_r5](horizon/p1/fit/A_r5/) | 1 |
+| [horizon/p1/fit/A_r6](horizon/p1/fit/A_r6/) | 1 |
+| [horizon/p1/fit/B_r1](horizon/p1/fit/B_r1/) | 1 |
+| [horizon/p1/fit/B_r2](horizon/p1/fit/B_r2/) | 1 |
+| [horizon/p1/fit/C_r1](horizon/p1/fit/C_r1/) | 1 |
+| [horizon/p1/fit/C_r2](horizon/p1/fit/C_r2/) | 1 |
+| [horizon/p1/fit/C_r3](horizon/p1/fit/C_r3/) | 1 |
+| [horizon/p1/fit/C_r4](horizon/p1/fit/C_r4/) | 1 |
+| [horizon/p1/fit/C_r5](horizon/p1/fit/C_r5/) | 1 |
+| [horizon/p1/fit/C_r6](horizon/p1/fit/C_r6/) | 1 |
+| [horizon/p1/fit/D_r1](horizon/p1/fit/D_r1/) | 1 |
+| [horizon/p1/fit/D_r2](horizon/p1/fit/D_r2/) | 1 |
+| [horizon/p1/fit/probeA300](horizon/p1/fit/probeA300/) | 1 |
+| [horizon/p1/l90](horizon/p1/l90/) | 1 |
+| [horizon/p1/rolls/A_r1_pool](horizon/p1/rolls/A_r1_pool/) | 2 |
+| [horizon/p1/rolls/A_r2_pool](horizon/p1/rolls/A_r2_pool/) | 2 |
+| [horizon/p1/rolls/A_r3_pool](horizon/p1/rolls/A_r3_pool/) | 2 |
+| [horizon/p1/rolls/A_r4_pool](horizon/p1/rolls/A_r4_pool/) | 2 |
+| [horizon/p1/rolls/A_r5_pool](horizon/p1/rolls/A_r5_pool/) | 2 |
+| [horizon/p1/rolls/A_r6_pool](horizon/p1/rolls/A_r6_pool/) | 2 |
+| [horizon/p1/rolls/B_r1_pool](horizon/p1/rolls/B_r1_pool/) | 2 |
+| [horizon/p1/rolls/B_r2_pool](horizon/p1/rolls/B_r2_pool/) | 2 |
+| [horizon/p1/rolls/B_r3_pool](horizon/p1/rolls/B_r3_pool/) | 2 |
+| [horizon/p1/rolls/C_r1_pool](horizon/p1/rolls/C_r1_pool/) | 2 |
+| [horizon/p1/rolls/C_r2_pool](horizon/p1/rolls/C_r2_pool/) | 2 |
+| [horizon/p1/rolls/C_r3_pool](horizon/p1/rolls/C_r3_pool/) | 2 |
+| [horizon/p1/rolls/C_r4_pool](horizon/p1/rolls/C_r4_pool/) | 2 |
+| [horizon/p1/rolls/C_r5_pool](horizon/p1/rolls/C_r5_pool/) | 2 |
+| [horizon/p1/rolls/C_r6_pool](horizon/p1/rolls/C_r6_pool/) | 2 |
+| [horizon/p1/rolls/D_r1_pool](horizon/p1/rolls/D_r1_pool/) | 2 |
+| [horizon/p1/rolls/D_r2_pool](horizon/p1/rolls/D_r2_pool/) | 2 |
+| [horizon/p1/rolls/D_r3_pool](horizon/p1/rolls/D_r3_pool/) | 2 |
+| [horizon/p1/rolls/ev_55_A_r3](horizon/p1/rolls/ev_55_A_r3/) | 2 |
+| [horizon/p1/rolls/ev_55_A_r6](horizon/p1/rolls/ev_55_A_r6/) | 2 |
+| [horizon/p1/rolls/ev_55_C_r3](horizon/p1/rolls/ev_55_C_r3/) | 2 |
+| [horizon/p1/rolls/ev_55_C_r6](horizon/p1/rolls/ev_55_C_r6/) | 2 |
+| [horizon/p1/rolls/ev_55_base](horizon/p1/rolls/ev_55_base/) | 2 |
+| [horizon/p1/rolls/ev_55_t55_EM10](horizon/p1/rolls/ev_55_t55_EM10/) | 2 |
+| [horizon/p1/rolls/ev_55_t55_SFT10](horizon/p1/rolls/ev_55_t55_SFT10/) | 2 |
+| [horizon/p1/rolls/ev_55_t55_SFT30](horizon/p1/rolls/ev_55_t55_SFT30/) | 2 |
+| [horizon/p1/rolls/ev_55_t55_SFT30_EM10](horizon/p1/rolls/ev_55_t55_SFT30_EM10/) | 2 |
+| [horizon/p1/rolls/ev_70_base](horizon/p1/rolls/ev_70_base/) | 2 |
+| [horizon/p1/rolls/ev_70_t70_EM10](horizon/p1/rolls/ev_70_t70_EM10/) | 2 |
+| [horizon/p1/rolls/ev_70_t70_SFT10](horizon/p1/rolls/ev_70_t70_SFT10/) | 2 |
+| [horizon/p1/rolls/ev_70_t70_SFT30](horizon/p1/rolls/ev_70_t70_SFT30/) | 2 |
+| [horizon/p1/rolls/ev_70_t70_SFT30_EM10](horizon/p1/rolls/ev_70_t70_SFT30_EM10/) | 2 |
+| [horizon/p1/rolls/l90c_t38](horizon/p1/rolls/l90c_t38/) | 2 |
+| [horizon/p1/rolls/l90c_t51](horizon/p1/rolls/l90c_t51/) | 2 |
+| [horizon/p1/rolls/l90c_t55](horizon/p1/rolls/l90c_t55/) | 2 |
+| [horizon/p1/rolls/l90c_t56](horizon/p1/rolls/l90c_t56/) | 2 |
+| [horizon/p1/rolls/l90c_t57](horizon/p1/rolls/l90c_t57/) | 2 |
+| [horizon/p1/rolls/l90c_t61](horizon/p1/rolls/l90c_t61/) | 2 |
+| [horizon/p1/rolls/l90c_t67](horizon/p1/rolls/l90c_t67/) | 2 |
+| [horizon/p1/rolls/l90c_t70](horizon/p1/rolls/l90c_t70/) | 2 |
+| [horizon/p1/rolls/l90c_t77](horizon/p1/rolls/l90c_t77/) | 2 |
+| [horizon/p1/rolls/l90c_t78](horizon/p1/rolls/l90c_t78/) | 2 |
+| [horizon/p1/rolls/sw_task0_T1](horizon/p1/rolls/sw_task0_T1/) | 2 |
+| [horizon/p1/warm/t55_EM10](horizon/p1/warm/t55_EM10/) | 1 |
+| [horizon/p1/warm/t55_SFT10](horizon/p1/warm/t55_SFT10/) | 1 |
+| [horizon/p1/warm/t55_SFT30](horizon/p1/warm/t55_SFT30/) | 1 |
+| [horizon/p1/warm/t55_SFT30_EM10](horizon/p1/warm/t55_SFT30_EM10/) | 1 |
+| [horizon/p1/warm/t70_EM10](horizon/p1/warm/t70_EM10/) | 1 |
+| [horizon/p1/warm/t70_SFT10](horizon/p1/warm/t70_SFT10/) | 1 |
+| [horizon/p1/warm/t70_SFT30](horizon/p1/warm/t70_SFT30/) | 1 |
+| [horizon/p1/warm/t70_SFT30_EM10](horizon/p1/warm/t70_SFT30_EM10/) | 1 |
 | [horizon/packet](horizon/packet/) | 1 |
 | [horizon/packet/regression](horizon/packet/regression/) | 8 |
 | [horizon/pair_eval](horizon/pair_eval/) | 6 |

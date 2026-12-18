@@ -1,8 +1,12 @@
 # OpenVLA post-training on LIBERO-Long
 
-**2026-12-17 · 新布局确认**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [最新权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261217) · [文件校验](SHA256SUMS)
+**2026-12-18 · 在线 GRPO 中期快照**　[实验索引](INDEX.md) · [逐回合复算](verify_results.py) · [最新权重](https://github.com/Nana1mi/openvla-libero-posttraining/releases/tag/results-20261217) · [文件校验](SHA256SUMS)
 
-本仓库记录 OpenVLA-7B 在 LIBERO-Long 上的后训练实验。重点考察样本路由、失败状态上的教师纠正、训练数据选择和组合任务中的信用分配。早期 SmolVLA 实验单列。所有机器人评测均在模拟器中进行。
+本仓库记录 OpenVLA-7B 在 LIBERO-Long 和 LIBERO-90 上的后训练实验，以及相应的基座筛查。重点考察样本路由、失败状态上的教师纠正、训练数据选择和组合任务中的信用分配。早期 SmolVLA 实验单列。所有机器人评测均在模拟器中进行。
+
+## LIBERO-90 单示范初始化与在线 GRPO
+
+**12 月 18 日 18:59 中期快照。** LIBERO-10 筛查未达到预设冷启动条件，转到 LIBERO-90 后选中任务 55。每轮采样 72 条后更新 300 步。基座起点 A 完成六轮，闭环评测从 2/24 到 4/24。SFT30 起点 C 从 4/24 到 1/24。B、D 正在第三轮采样，初步结果尚不足以判断初始化差异。[中期报告](horizon/p1_results.md) · [LIBERO-10 筛查](horizon/p0_results.md) · [LIBERO-90 筛查](horizon/p1_l90_results.md) · [复算](verify_p1.py)
 
 ## 加大更新力度后，单示范 EM + SRPO 能否在新布局上保持收益？
 
